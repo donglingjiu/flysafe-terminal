@@ -1,0 +1,15 @@
+[   0.0s][DIAG] listening on udpin:127.0.0.1:14540 ...
+[   0.0s][DIAG] monitoring... (Ctrl+C stop)
+[   0.0s][DIAG] == STATUS: normal ==
+[   2.0s][DIAG] == STATUS: normal ==
+[   4.0s][DIAG] == STATUS: normal ==
+[   6.1s][DIAG] == STATUS: normal ==
+[   8.1s][DIAG] == STATUS: normal ==
+[  10.1s][DIAG] == STATUS: normal ==
+[  12.1s][DIAG] == STATUS: normal ==
+[  14.1s][DIAG] == STATUS: normal ==
+[  16.1s][DIAG] == STATUS: normal ==
+[  18.2s][DIAG] == STATUS: normal ==
+[  20.2s][DIAG] == STATUS: normal ==
+[  22.2s][DIAG] == STATUS: normal ==
+[  24.2s][DIAG] == STATUS: normal ==
