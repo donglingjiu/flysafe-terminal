@@ -1,9 +1,14 @@
 ﻿#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-mock_vehicle.py - 模拟飞控 v3（新增优雅退出）
-  Ctrl+C 时打印退出摘要（运行时长/发包轮数）而不是裸堆栈。
-  其余逻辑与 v2 相同: 原生socket源端口14550 + MAVLink打包器分离。
+mock_vehicle.py - 模拟飞控 v4（剧情编排调度器）
+新增:
+  --schedule "normal:8,gps_loss:15,comm_loss:18,voltage_drop:15,normal:12"
+      单进程按剧本顺序切换剧情, 每段限时自动切换, 进程不退出,
+      遥测流无空洞, 引擎可输出干净的归因剧本
+  --duration 15
+      单剧情限时自动停止
+  修复: comm_loss 静默期打印改用独立计数器节流(旧版会刷屏)
 """
 import time
 import math
@@ -11,7 +16,7 @@ import argparse
 import socket
 from pymavlink import mavutil
 
-FAULT_T = 6.0  # 故障注入时刻(秒)
+FAULT_T = 6.0  # 每段剧情内的故障注入时刻(秒)
 
 
 class UDPSender:
@@ -25,18 +30,17 @@ class UDPSender:
 
 class MockVehicle:
     def __init__(self, target_ip="127.0.0.1", target_port=14540,
-                 src_port=14550, scenario="normal"):
+                 src_port=14550, schedule=None):
         self.sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
         self.sock.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
         self.sock.bind(("127.0.0.1", src_port))
         self.mav = mavutil.mavlink.MAVLink(
             UDPSender(self.sock, (target_ip, target_port)),
             srcSystem=1, srcComponent=1)
-        self.scenario = scenario
-        self.t0 = time.time()
-
-    def elapsed(self):
-        return time.time() - self.t0
+        self.schedule = schedule
+        self.scenario = self.schedule[0][0]
+        self.t_start = time.time()   # 进程总时钟
+        self.t0 = self.t_start       # 当前剧情时钟
 
     def send_heartbeat(self):
         self.mav.heartbeat_send(
@@ -47,7 +51,7 @@ class MockVehicle:
             mavutil.mavlink.MAV_STATE_ACTIVE)
 
     def send_attitude(self):
-        t = self.elapsed()
+        t = time.time() - self.t0
         self.mav.attitude_send(
             int(t * 1000) & 0xFFFFFFFF,
             0.1 * math.sin(t),
@@ -56,7 +60,7 @@ class MockVehicle:
             0, 0, 0)
 
     def send_position(self):
-        t = self.elapsed()
+        t = time.time() - self.t0
         lat = int(39.9e7 + 2000 * math.sin(t * 0.3))
         lon = int(116.4e7 + 2000 * math.cos(t * 0.3))
         alt = 50000
@@ -76,15 +80,34 @@ class MockVehicle:
             0, 0, 0, 0, 0, 0)
 
     def run(self):
-        print("[MOCK] scenario={} -> {}:{}  (src port {}, fault at t={:.0f}s, Ctrl+C stop)".format(
-            self.scenario, "127.0.0.1", 14540, self.sock.getsockname()[1], FAULT_T))
+        plan = " -> ".join("{}({})".format(s, "{:.0f}s".format(d) if d else "inf")
+                           for s, d in self.schedule)
+        print("[MOCK] plan: {}".format(plan))
+        print("[MOCK] target 127.0.0.1:14540  (src port {})".format(self.sock.getsockname()[1]))
         seq = 0
+        silent_seq = 0
+        idx = 0
         try:
             while True:
-                t = self.elapsed()
+                scen, dur = self.schedule[idx]
+                if self.scenario != scen:
+                    self.scenario = scen
+                    self.t0 = time.time()
+                    print("[MOCK] >>> switch to {}  (total {:.1f}s)".format(
+                        scen, time.time() - self.t_start))
+                t = time.time() - self.t0
 
+                # 当前剧情限时到 -> 切下一段
+                if dur is not None and t >= dur:
+                    idx += 1
+                    if idx >= len(self.schedule):
+                        break
+                    continue
+
+                # 剧情: 通信全静默(心跳/GPS/姿态/电压全停)
                 if self.scenario == "comm_loss" and t > FAULT_T:
-                    if seq % 40 == 0:
+                    silent_seq += 1
+                    if silent_seq % 40 == 0:
                         print("[MOCK] t={:5.1f}s  HEARTBEAT SILENT".format(t))
                     time.sleep(0.05)
                     continue
@@ -103,22 +126,39 @@ class MockVehicle:
 
                 if seq % 100 == 0:
                     state = "GPS-OK" if gps_ok else "GPS-LOST"
-                    print("[MOCK] t={:5.1f}s  {}  volt={}mV".format(t, state, volt))
+                    print("[MOCK] [{:>6.1f}s|{}] {}  volt={}mV".format(
+                        time.time() - self.t_start, self.scenario, state, volt))
                 seq += 1
                 time.sleep(0.05)
         except KeyboardInterrupt:
-            print("\n[MOCK] stopped cleanly: t={:.1f}s, {} cycles (~{} msgs sent)".format(
-                self.elapsed(), seq, seq * 4))
+            print("\n[MOCK] stopped cleanly: total={:.1f}s, {} cycles".format(
+                time.time() - self.t_start, seq))
         finally:
             self.sock.close()
+        print("[MOCK] plan finished")
 
 
 if __name__ == "__main__":
-    p = argparse.ArgumentParser(description="Mock flight controller (raw UDP + pymavlink packer)")
+    p = argparse.ArgumentParser(description="Mock flight controller v4 (scenario scheduler)")
     p.add_argument("--scenario", default="normal",
                    choices=["normal", "gps_loss", "comm_loss", "voltage_drop"])
+    p.add_argument("--schedule", default=None,
+                   help='plan, e.g. "normal:8,gps_loss:15,comm_loss:18,voltage_drop:15,normal:12"')
+    p.add_argument("--duration", type=float, default=None,
+                   help="single-scenario auto stop after N seconds")
     p.add_argument("--port", type=int, default=14540)
     p.add_argument("--ip", default="127.0.0.1")
     p.add_argument("--srcport", type=int, default=14550)
     args = p.parse_args()
-    MockVehicle(args.ip, args.port, src_port=args.srcport, scenario=args.scenario).run()
+
+    if args.schedule:
+        sched = []
+        for part in args.schedule.split(","):
+            name, _, d = part.strip().partition(":")
+            sched.append((name, float(d) if d else None))
+    elif args.duration:
+        sched = [(args.scenario, args.duration)]
+    else:
+        sched = [(args.scenario, None)]
+
+    MockVehicle(args.ip, args.port, src_port=args.srcport, schedule=sched).run()

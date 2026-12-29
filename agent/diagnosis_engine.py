@@ -1,15 +1,12 @@
 ﻿#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-diagnosis_engine.py - 失控归因诊断引擎 v2（新增相关性归因）
-升级点:
-  1. 保留时间戳日志、六类权重、防重复标志
-  2. 相关性合并: 心跳超时(根因)与GPS断流(症状)在 CORR_WINDOW 秒内先后发生,
-     判为同一链路故障簇 -> 症状权重归并给根因, 输出证据链标注
-  3. 链路恢复即清账: 心跳RECOVERED时清空全部权重, 归因时钟重置
-效果对比 (comm_loss剧情):
-  v1: FAULT communication 50%        <- 症状与根因平分秋色
-  v2: FAULT communication 100% [symptoms: sensor]  <- 根因+证据链
+diagnosis_engine.py v3 - 相关性归因 + 三类恢复清账
+  v2 基础上新增:
+    GPS流恢复   -> sensor 权重清零 (症状解除, 不污染下一段归因)
+    电压恢复    -> power  权重清零
+    心跳恢复    -> 全部清账 (v2已有: 通信是遥测载体, 恢复即重置)
+  配合 mock v4 的 --schedule 剧情编排, 引擎可输出逐段干净的归因剧本
 """
 import time
 import argparse
@@ -17,8 +14,8 @@ from pymavlink import mavutil
 
 FAULT_KEYS = ["communication", "sensor", "power", "firmware", "interference", "logic"]
 
-CORR_WINDOW = 3.0           # 相关性判定窗口(秒): 症状与根因触发时刻的最大间隔
-LINK_SYMPTOMS = ["sensor"]  # 可归并为链路故障症状的类别(当前: GPS流断流)
+CORR_WINDOW = 3.0
+LINK_SYMPTOMS = ["sensor"]
 T0 = time.time()
 
 
@@ -30,7 +27,7 @@ class FaultDiagnosisEngine:
     def __init__(self, connection_string="udpin:127.0.0.1:14540"):
         self.conn_str = connection_string
         self.weights = {k: 0.0 for k in FAULT_KEYS}
-        self.trigger_times = {k: None for k in FAULT_KEYS}  # 每类最近一次触发时刻
+        self.trigger_times = {k: None for k in FAULT_KEYS}
         self.last_heartbeat = None
         self.last_gps = None
         self.gps_ever_seen = False
@@ -38,7 +35,6 @@ class FaultDiagnosisEngine:
         self.gps_lost_fired = False
 
     def reset_account(self):
-        """归因清账: 权重与触发时刻全部归零"""
         self.weights = {k: 0.0 for k in FAULT_KEYS}
         self.trigger_times = {k: None for k in FAULT_KEYS}
         self.gps_lost_fired = False
@@ -64,8 +60,10 @@ class FaultDiagnosisEngine:
         if msg_type == "GLOBAL_POSITION_INT":
             self.gps_ever_seen = True
             if self.gps_lost_fired:
-                print(ts() + "[DIAG] GPS stream RECOVERED")
+                print(ts() + "[DIAG] GPS stream RECOVERED -> sensor cleared")
                 self.gps_lost_fired = False
+                self.weights["sensor"] = 0.0
+                self.trigger_times["sensor"] = None
             self.last_gps = now
 
         if msg_type == "SYS_STATUS":
@@ -74,6 +72,10 @@ class FaultDiagnosisEngine:
                 self.weights["power"] += 1.0
                 self.trigger_times["power"] = now
                 print(ts() + "[DIAG] voltage drop {}mV -> power +1".format(v))
+            elif v >= 10500 and self.weights["power"] > 0:
+                print(ts() + "[DIAG] voltage RECOVERED -> power cleared")
+                self.weights["power"] = 0.0
+                self.trigger_times["power"] = None
 
         if msg_type == "ATTITUDE":
             if abs(msg.roll) > 1.0 or abs(msg.pitch) > 1.0:
@@ -81,12 +83,10 @@ class FaultDiagnosisEngine:
                 self.trigger_times["sensor"] = now
 
     def diagnose(self):
-        """返回 (根因, 置信度, 症状列表)"""
         total = sum(self.weights.values())
         if total <= 0:
             return None, 0.0, []
 
-        # 相关性合并: 心跳超时为根因, 窗口内触发的症状权重归并给它
         symptoms = []
         comm_t = self.trigger_times.get("communication")
         if comm_t is not None:
@@ -158,7 +158,7 @@ class FaultDiagnosisEngine:
 
 
 if __name__ == "__main__":
-    p = argparse.ArgumentParser(description="Fault diagnosis engine v2 (correlation attribution)")
+    p = argparse.ArgumentParser(description="Fault diagnosis engine v3 (correlation + recovery clearing)")
     p.add_argument("--connection", default="udpin:127.0.0.1:14540")
     args = p.parse_args()
     FaultDiagnosisEngine(args.connection).run()
