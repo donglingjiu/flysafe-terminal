@@ -12,7 +12,7 @@ Start-Sleep -Seconds 1
 
 Write-Host "[2/4] 后台启动引擎(最小化窗口, 日志落盘 $logFile)" -ForegroundColor Cyan
 Remove-Item $logFile -ErrorAction SilentlyContinue
-$engProc = Start-Process -FilePath "python" -ArgumentList "-u","agent\diagnosis_engine.py","--log",$logFile -WorkingDirectory $root -PassThru -WindowStyle Minimized
+$engProc = Start-Process -FilePath "python" -ArgumentList "-u","agent\diagnosis_engine.py","--log",$logFile,"--max-runtime","85" -WorkingDirectory $root -PassThru -WindowStyle Minimized
 Start-Sleep -Seconds 3
 if ($engProc.HasExited) {
     Write-Host "[ABORT] 引擎启动失败, 请检查 agent\diagnosis_engine.py" -ForegroundColor Red
@@ -30,8 +30,10 @@ $ev | ForEach-Object { $_.Line }
 Write-Host ""
 if ($ev.Count -ge 5) {
     Write-Host "=== 九幕剧本通关! 关键证据 $($ev.Count) 条, 物证: $logFile ===" -ForegroundColor Green
-    Stop-Process -Id $engProc.Id -Force -ErrorAction SilentlyContinue
-    Write-Host "(后台引擎已自动收尾)" -ForegroundColor Gray
+    Wait-Process -Id $engProc.Id -Timeout 20 -ErrorAction SilentlyContinue
+    if (-not $engProc.HasExited) { Stop-Process -Id $engProc.Id -Force -ErrorAction SilentlyContinue }
+    Write-Host "(引擎已优雅退出, 日志完整落盘)" -ForegroundColor Gray
 } else {
     Write-Host "=== 证据不足($($ev.Count)/5), 引擎未收尾, 排查 $logFile 后重跑 ===" -ForegroundColor Red
 }
+

@@ -9,3 +9,222 @@
 [  12.2s][DIAG] == STATUS: normal ==
 [  14.2s][DIAG] == STATUS: normal ==
 [  16.2s][DIAG] == STATUS: normal ==
+[  18.2s][DIAG] == STATUS: normal ==
+[  20.0s][DIAG] GPS stream lost >3s -> sensor +1
+[  20.3s][DIAG] == FAULT: sensor         confidence 100.0% ==
+[  22.3s][DIAG] == FAULT: sensor         confidence 100.0% ==
+[  24.3s][DIAG] == FAULT: sensor         confidence 100.0% ==
+[  26.0s][DIAG] GPS stream RECOVERED -> sensor cleared
+[  26.3s][DIAG] == STATUS: normal ==
+[  28.4s][DIAG] == STATUS: normal ==
+[  30.4s][DIAG] == STATUS: normal ==
+[  32.4s][DIAG] == STATUS: normal ==
+[  34.5s][DIAG] == STATUS: normal ==
+[  35.1s][DIAG] GPS stream lost >3s -> sensor +1
+[  36.5s][DIAG] == FAULT: sensor         confidence 100.0% ==
+[  37.0s][DIAG] heartbeat TIMEOUT >5s -> communication +1
+[  38.5s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  40.5s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  42.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  44.1s][DIAG] heartbeat RECOVERED -> attribution reset
+[  44.6s][DIAG] == STATUS: normal ==
+[  46.6s][DIAG] == STATUS: normal ==
+[  48.7s][DIAG] == STATUS: normal ==
+[  50.1s][DIAG] voltage drop 9129mV -> power +1
+[  50.2s][DIAG] voltage drop 9144mV -> power +1
+[  50.2s][DIAG] voltage drop 9159mV -> power +1
+[  50.3s][DIAG] voltage drop 9174mV -> power +1
+[  50.3s][DIAG] voltage drop 9190mV -> power +1
+[  50.4s][DIAG] voltage drop 9205mV -> power +1
+[  50.4s][DIAG] voltage drop 9220mV -> power +1
+[  50.5s][DIAG] voltage drop 9235mV -> power +1
+[  50.5s][DIAG] voltage drop 9250mV -> power +1
+[  50.6s][DIAG] voltage drop 9265mV -> power +1
+[  50.6s][DIAG] voltage drop 9280mV -> power +1
+[  50.7s][DIAG] voltage drop 9295mV -> power +1
+[  50.7s][DIAG] == FAULT: power          confidence 100.0% ==
+[  50.7s][DIAG] voltage drop 9309mV -> power +1
+[  50.8s][DIAG] voltage drop 9323mV -> power +1
+[  50.8s][DIAG] voltage drop 9337mV -> power +1
+[  50.9s][DIAG] voltage drop 9350mV -> power +1
+[  50.9s][DIAG] voltage drop 9363mV -> power +1
+[  51.0s][DIAG] voltage drop 9376mV -> power +1
+[  51.0s][DIAG] voltage drop 9388mV -> power +1
+[  51.1s][DIAG] voltage drop 9400mV -> power +1
+[  51.1s][DIAG] voltage drop 9411mV -> power +1
+[  51.2s][DIAG] voltage drop 9421mV -> power +1
+[  51.2s][DIAG] voltage drop 9431mV -> power +1
+[  51.3s][DIAG] voltage drop 9441mV -> power +1
+[  51.3s][DIAG] voltage drop 9449mV -> power +1
+[  51.4s][DIAG] voltage drop 9458mV -> power +1
+[  51.4s][DIAG] voltage drop 9465mV -> power +1
+[  51.5s][DIAG] voltage drop 9472mV -> power +1
+[  51.5s][DIAG] voltage drop 9478mV -> power +1
+[  51.6s][DIAG] voltage drop 9483mV -> power +1
+[  51.6s][DIAG] voltage drop 9488mV -> power +1
+[  51.7s][DIAG] voltage drop 9492mV -> power +1
+[  51.7s][DIAG] voltage drop 9495mV -> power +1
+[  51.8s][DIAG] voltage drop 9497mV -> power +1
+[  51.8s][DIAG] voltage drop 9499mV -> power +1
+[  51.9s][DIAG] voltage drop 9499mV -> power +1
+[  52.0s][DIAG] voltage drop 9499mV -> power +1
+[  52.0s][DIAG] voltage drop 9499mV -> power +1
+[  52.1s][DIAG] voltage drop 9497mV -> power +1
+[  52.1s][DIAG] voltage drop 9495mV -> power +1
+[  52.2s][DIAG] voltage drop 9492mV -> power +1
+[  52.2s][DIAG] voltage drop 9488mV -> power +1
+[  52.3s][DIAG] voltage drop 9483mV -> power +1
+[  52.3s][DIAG] voltage drop 9478mV -> power +1
+[  52.4s][DIAG] voltage drop 9472mV -> power +1
+[  52.4s][DIAG] voltage drop 9465mV -> power +1
+[  52.5s][DIAG] voltage drop 9458mV -> power +1
+[  52.5s][DIAG] voltage drop 9450mV -> power +1
+[  52.6s][DIAG] voltage drop 9441mV -> power +1
+[  52.6s][DIAG] voltage drop 9432mV -> power +1
+[  52.7s][DIAG] voltage drop 9422mV -> power +1
+[  52.7s][DIAG] voltage drop 9412mV -> power +1
+[  52.7s][DIAG] voltage drop 9401mV -> power +1
+[  52.7s][DIAG] == FAULT: power          confidence 100.0% ==
+[  52.8s][DIAG] voltage drop 9389mV -> power +1
+[  52.8s][DIAG] voltage drop 9377mV -> power +1
+[  52.9s][DIAG] voltage drop 9364mV -> power +1
+[  52.9s][DIAG] voltage drop 9351mV -> power +1
+[  53.0s][DIAG] voltage drop 9338mV -> power +1
+[  53.0s][DIAG] voltage drop 9324mV -> power +1
+[  53.1s][DIAG] voltage drop 9310mV -> power +1
+[  53.2s][DIAG] voltage drop 9296mV -> power +1
+[  53.2s][DIAG] voltage drop 9281mV -> power +1
+[  53.3s][DIAG] voltage drop 9267mV -> power +1
+[  53.3s][DIAG] voltage drop 9252mV -> power +1
+[  53.4s][DIAG] voltage drop 9237mV -> power +1
+[  53.4s][DIAG] voltage drop 9222mV -> power +1
+[  53.5s][DIAG] voltage drop 9206mV -> power +1
+[  53.5s][DIAG] voltage drop 9191mV -> power +1
+[  53.6s][DIAG] voltage drop 9176mV -> power +1
+[  53.6s][DIAG] voltage drop 9161mV -> power +1
+[  53.7s][DIAG] voltage drop 9146mV -> power +1
+[  53.7s][DIAG] voltage drop 9131mV -> power +1
+[  53.8s][DIAG] voltage drop 9116mV -> power +1
+[  53.8s][DIAG] voltage drop 9102mV -> power +1
+[  53.9s][DIAG] voltage drop 9088mV -> power +1
+[  53.9s][DIAG] voltage drop 9074mV -> power +1
+[  54.0s][DIAG] voltage drop 9060mV -> power +1
+[  54.0s][DIAG] voltage drop 9047mV -> power +1
+[  54.1s][DIAG] voltage drop 9034mV -> power +1
+[  54.1s][DIAG] voltage drop 9021mV -> power +1
+[  54.2s][DIAG] voltage drop 9009mV -> power +1
+[  54.2s][DIAG] voltage drop 8998mV -> power +1
+[  54.3s][DIAG] voltage drop 8987mV -> power +1
+[  54.3s][DIAG] voltage drop 8977mV -> power +1
+[  54.4s][DIAG] voltage drop 8967mV -> power +1
+[  54.4s][DIAG] voltage drop 8957mV -> power +1
+[  54.5s][DIAG] voltage drop 8949mV -> power +1
+[  54.5s][DIAG] voltage drop 8941mV -> power +1
+[  54.6s][DIAG] voltage drop 8933mV -> power +1
+[  54.6s][DIAG] voltage drop 8927mV -> power +1
+[  54.7s][DIAG] voltage drop 8921mV -> power +1
+[  54.8s][DIAG] voltage drop 8915mV -> power +1
+[  54.8s][DIAG] == FAULT: power          confidence 100.0% ==
+[  54.8s][DIAG] voltage drop 8911mV -> power +1
+[  54.9s][DIAG] voltage drop 8907mV -> power +1
+[  54.9s][DIAG] voltage drop 8904mV -> power +1
+[  55.0s][DIAG] voltage drop 8902mV -> power +1
+[  55.0s][DIAG] voltage drop 8900mV -> power +1
+[  55.1s][DIAG] voltage drop 8900mV -> power +1
+[  55.1s][DIAG] voltage drop 8900mV -> power +1
+[  55.2s][DIAG] voltage drop 8900mV -> power +1
+[  55.2s][DIAG] voltage drop 8902mV -> power +1
+[  55.2s][DIAG] voltage drop 8904mV -> power +1
+[  55.3s][DIAG] voltage drop 8907mV -> power +1
+[  55.3s][DIAG] voltage drop 8911mV -> power +1
+[  55.4s][DIAG] voltage drop 8916mV -> power +1
+[  55.4s][DIAG] voltage drop 8921mV -> power +1
+[  55.5s][DIAG] voltage drop 8927mV -> power +1
+[  55.5s][DIAG] voltage drop 8934mV -> power +1
+[  55.6s][DIAG] voltage drop 8941mV -> power +1
+[  55.6s][DIAG] voltage drop 8949mV -> power +1
+[  55.7s][DIAG] voltage drop 8958mV -> power +1
+[  55.7s][DIAG] voltage drop 8967mV -> power +1
+[  55.8s][DIAG] voltage drop 8978mV -> power +1
+[  55.8s][DIAG] voltage drop 8988mV -> power +1
+[  55.9s][DIAG] voltage drop 8999mV -> power +1
+[  56.0s][DIAG] voltage drop 9011mV -> power +1
+[  56.0s][DIAG] voltage drop 9023mV -> power +1
+[  56.1s][DIAG] voltage drop 9035mV -> power +1
+[  56.1s][DIAG] voltage drop 9048mV -> power +1
+[  56.2s][DIAG] voltage drop 9062mV -> power +1
+[  56.2s][DIAG] voltage drop 9075mV -> power +1
+[  56.3s][DIAG] voltage drop 9089mV -> power +1
+[  56.3s][DIAG] voltage drop 9104mV -> power +1
+[  56.4s][DIAG] voltage drop 9118mV -> power +1
+[  56.4s][DIAG] voltage drop 9133mV -> power +1
+[  56.5s][DIAG] voltage drop 9148mV -> power +1
+[  56.5s][DIAG] voltage drop 9163mV -> power +1
+[  56.6s][DIAG] voltage drop 9178mV -> power +1
+[  56.6s][DIAG] voltage drop 9193mV -> power +1
+[  56.7s][DIAG] voltage drop 9208mV -> power +1
+[  56.7s][DIAG] voltage drop 9223mV -> power +1
+[  56.8s][DIAG] voltage drop 9239mV -> power +1
+[  56.8s][DIAG] == FAULT: power          confidence 100.0% ==
+[  56.8s][DIAG] voltage drop 9254mV -> power +1
+[  56.9s][DIAG] voltage drop 9268mV -> power +1
+[  56.9s][DIAG] voltage drop 9283mV -> power +1
+[  56.9s][DIAG] voltage drop 9298mV -> power +1
+[  57.0s][DIAG] voltage drop 9312mV -> power +1
+[  57.0s][DIAG] voltage drop 9326mV -> power +1
+[  57.1s][DIAG] voltage drop 9339mV -> power +1
+[  57.1s][DIAG] voltage drop 9353mV -> power +1
+[  57.2s][DIAG] voltage drop 9366mV -> power +1
+[  57.3s][DIAG] voltage drop 9378mV -> power +1
+[  57.3s][DIAG] voltage drop 9390mV -> power +1
+[  57.4s][DIAG] voltage drop 9402mV -> power +1
+[  57.4s][DIAG] voltage drop 9413mV -> power +1
+[  57.5s][DIAG] voltage drop 9423mV -> power +1
+[  57.5s][DIAG] voltage drop 9433mV -> power +1
+[  57.6s][DIAG] voltage drop 9442mV -> power +1
+[  57.6s][DIAG] voltage drop 9451mV -> power +1
+[  57.7s][DIAG] voltage drop 9459mV -> power +1
+[  57.7s][DIAG] voltage drop 9466mV -> power +1
+[  57.8s][DIAG] voltage drop 9473mV -> power +1
+[  57.8s][DIAG] voltage drop 9479mV -> power +1
+[  57.9s][DIAG] voltage drop 9484mV -> power +1
+[  57.9s][DIAG] voltage drop 9488mV -> power +1
+[  58.0s][DIAG] voltage drop 9492mV -> power +1
+[  58.0s][DIAG] voltage drop 9495mV -> power +1
+[  58.1s][DIAG] voltage drop 9497mV -> power +1
+[  58.1s][DIAG] voltage drop 9499mV -> power +1
+[  58.2s][DIAG] voltage drop 9499mV -> power +1
+[  58.2s][DIAG] voltage drop 9499mV -> power +1
+[  58.3s][DIAG] voltage drop 9499mV -> power +1
+[  58.3s][DIAG] voltage drop 9497mV -> power +1
+[  58.4s][DIAG] voltage drop 9494mV -> power +1
+[  58.4s][DIAG] voltage drop 9491mV -> power +1
+[  58.5s][DIAG] voltage drop 9487mV -> power +1
+[  58.5s][DIAG] voltage drop 9483mV -> power +1
+[  58.6s][DIAG] voltage drop 9477mV -> power +1
+[  58.6s][DIAG] voltage drop 9471mV -> power +1
+[  58.7s][DIAG] voltage drop 9465mV -> power +1
+[  58.7s][DIAG] voltage drop 9457mV -> power +1
+[  58.8s][DIAG] voltage drop 9449mV -> power +1
+[  58.8s][DIAG] voltage drop 9440mV -> power +1
+[  58.8s][DIAG] == FAULT: power          confidence 100.0% ==
+[  58.9s][DIAG] voltage drop 9431mV -> power +1
+[  58.9s][DIAG] voltage drop 9421mV -> power +1
+[  59.0s][DIAG] voltage drop 9411mV -> power +1
+[  59.0s][DIAG] voltage drop 9400mV -> power +1
+[  59.1s][DIAG] voltage RECOVERED -> power cleared
+[  60.9s][DIAG] == STATUS: normal ==
+[  62.9s][DIAG] == STATUS: normal ==
+[  64.9s][DIAG] == STATUS: normal ==
+[  67.0s][DIAG] == STATUS: normal ==
+[  69.0s][DIAG] == STATUS: normal ==
+[  71.0s][DIAG] == STATUS: normal ==
+[  73.0s][DIAG] == STATUS: normal ==
+[  74.1s][DIAG] GPS stream lost >3s -> sensor +1
+[  75.1s][DIAG] == FAULT: sensor         confidence 100.0% ==
+[  76.1s][DIAG] heartbeat TIMEOUT >5s -> communication +1
+[  77.1s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  79.1s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  81.1s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  83.1s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  85.0s][DIAG] max-runtime reached -> clean shutdown (log flushed)

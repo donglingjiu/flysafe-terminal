@@ -40,7 +40,7 @@ class TeeWriter:
 
 
 class FaultDiagnosisEngine:
-    def __init__(self, connection_string="udpin:127.0.0.1:14540"):
+    def __init__(self, connection_string="udpin:127.0.0.1:14540", max_runtime=None):
         self.conn_str = connection_string
         self.weights = {k: 0.0 for k in FAULT_KEYS}
         self.trigger_times = {k: None for k in FAULT_KEYS}
@@ -49,6 +49,7 @@ class FaultDiagnosisEngine:
         self.gps_ever_seen = False
         self.hb_timeout_fired = False
         self.gps_lost_fired = False
+        self.max_runtime = max_runtime
 
     def reset_account(self):
         self.weights = {k: 0.0 for k in FAULT_KEYS}
@@ -131,6 +132,9 @@ class FaultDiagnosisEngine:
         try:
             while True:
                 now = time.time()
+                if self.max_runtime and now - T0 > self.max_runtime:
+                    print(ts() + "[DIAG] max-runtime reached -> clean shutdown (log flushed)")
+                    break
 
                 if (self.last_heartbeat is not None
                         and not self.hb_timeout_fired
@@ -180,9 +184,11 @@ class FaultDiagnosisEngine:
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description="Fault diagnosis engine v3.2 (correlation + recovery + drain-loop)")
     p.add_argument("--connection", default="udpin:127.0.0.1:14540")
+    p.add_argument("--max-runtime", type=float, default=None, help="秒, 到时优雅退出并关闭日志文件")
     p.add_argument("--log", default=None,
                    help="落盘文件(UTF-8行缓冲), 用 .txt 绕开 .gitignore 的 *.log 规则")
     args = p.parse_args()
     if args.log:
         sys.stdout = TeeWriter(args.log)
-    FaultDiagnosisEngine(args.connection).run()
+    FaultDiagnosisEngine(args.connection, max_runtime=args.max_runtime).run()
+
