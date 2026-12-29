@@ -1,14 +1,16 @@
 ﻿#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-diagnosis_engine.py v3 - 相关性归因 + 三类恢复清账
-  v2 基础上新增:
-    GPS流恢复   -> sensor 权重清零 (症状解除, 不污染下一段归因)
-    电压恢复    -> power  权重清零
-    心跳恢复    -> 全部清账 (v2已有: 通信是遥测载体, 恢复即重置)
-  配合 mock v4 的 --schedule 剧情编排, 引擎可输出逐段干净的归因剧本
+diagnosis_engine.py v3.2 - 相关性归因 + 恢复清账 + 内部落盘 + 缓冲排空
+  v3.2 关键修复: 主循环每轮【排空接收缓冲】(drain loop)
+    旧版每 50ms 只消费 1 条消息(20条/s), 而mock生产80条/s, 4:1赤字导致:
+      - UDP缓冲积压/溢出, 引擎处理的是数秒前的旧消息
+      - 时间基准滞后 → 相关性合并窗口(±3s)失效 → root-cause cluster 永不触发
+      - 恢复信号(电压恢复/GPS恢复)在积压中丢失 → 僵尸FAULT永不消账
+    v3.2 每轮把缓冲区取空, 消费速度=生产速度, 时间基准恢复实时性
 """
 import time
+import sys
 import argparse
 from pymavlink import mavutil
 
@@ -21,6 +23,20 @@ T0 = time.time()
 
 def ts():
     return "[{:6.1f}s]".format(time.time() - T0)
+
+
+class TeeWriter:
+    def __init__(self, filepath):
+        self.terminal = sys.__stdout__
+        self.log = open(filepath, "a", encoding="utf-8", buffering=1)
+
+    def write(self, s):
+        self.terminal.write(s)
+        self.log.write(s)
+
+    def flush(self):
+        self.terminal.flush()
+        self.log.flush()
 
 
 class FaultDiagnosisEngine:
@@ -132,9 +148,13 @@ class FaultDiagnosisEngine:
                     print(ts() + "[DIAG] GPS stream lost >3s -> sensor +1")
                     self.gps_lost_fired = True
 
-                msg = self.conn.recv_match(blocking=False)
-                if msg is not None:
+                # ---- v3.2 核心修复: 排空接收缓冲(消费速度匹配生产速度) ----
+                while True:
+                    msg = self.conn.recv_match(blocking=False)
+                    if msg is None:
+                        break
                     self.feed(msg.get_type(), msg, now)
+                # ------------------------------------------------------
 
                 if last_report is None or now - last_report >= 2.0:
                     fault, conf, symptoms = self.diagnose()
@@ -158,7 +178,11 @@ class FaultDiagnosisEngine:
 
 
 if __name__ == "__main__":
-    p = argparse.ArgumentParser(description="Fault diagnosis engine v3 (correlation + recovery clearing)")
+    p = argparse.ArgumentParser(description="Fault diagnosis engine v3.2 (correlation + recovery + drain-loop)")
     p.add_argument("--connection", default="udpin:127.0.0.1:14540")
+    p.add_argument("--log", default=None,
+                   help="落盘文件(UTF-8行缓冲), 用 .txt 绕开 .gitignore 的 *.log 规则")
     args = p.parse_args()
+    if args.log:
+        sys.stdout = TeeWriter(args.log)
     FaultDiagnosisEngine(args.connection).run()
