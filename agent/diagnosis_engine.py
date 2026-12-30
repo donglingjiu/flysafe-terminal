@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
 diagnosis_engine.py v3.5 = v3.4(WS桥+快照) + 通用接入层(Adapter)
@@ -71,7 +71,12 @@ def ws_bridge(port):
         async with websockets.serve(handler, "127.0.0.1", port):
             await push_loop()
 
-    asyncio.run(main_ws())
+    try:
+        asyncio.run(main_ws())
+    except OSError as e:
+        print('[BRIDGE][X] 端口', port, '被占用或不可用:', e)
+        print('[BRIDGE][X] 处置: 先停旧引擎(taskkill /F /IM python.exe) 或换端口(--ws 5679); 桥不启动')
+        return
 
 
 class FaultDiagnosisEngine:

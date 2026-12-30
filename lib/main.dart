@@ -40,11 +40,13 @@ class Device {
         diagnosable = j['diagnosable'] as String? ?? '',
         adapterHint = j['adapter_hint'] as String? ?? '',
         txt = ((j['txt'] ?? const {}) as Map)
-            .map((k, v) => MapEntry(k.toString(), v.toString()));
+            .map((k, v) => MapEntry(k.toString(), v.toString()))
+            ..removeWhere((k, v) => k.isEmpty || v == 'null');
 
   bool get isBle => source == 'ble';
   bool get isProbable => diagnosable == 'probable';
   bool get isAnonymous => isBle && (name.isEmpty || name == '(unknown)');
+  String get shortType => type.contains('._') ? type.split('.').first : type;
 }
 
 // ================= App 入口 =================
@@ -179,7 +181,7 @@ class _DeviceListPageState extends State<DeviceListPage> {
         ]),
         subtitle: d.isBle
             ? Text('${d.addr}   rssi=${d.rssi}')
-            : Text('${d.type}   ${d.addr}:${d.port}'),
+            : Text('${d.shortType}   ${d.addr}:${d.port}'),
         onTap: () => Navigator.push(ctx,
             MaterialPageRoute(builder: (_) => DeviceDetailPage(device: d))),
       ),
@@ -221,7 +223,7 @@ class DeviceDetailPage extends StatelessWidget {
                     Text(device.isBle ? device.addr : '${device.addr}:${device.port}',
                         style: const TextStyle(
                             fontSize: 16, fontWeight: FontWeight.bold)),
-                    if (!device.isBle) Text(device.type),
+                    if (!device.isBle) Text(device.shortType),
                     if (device.rssi != null) Text('信号 rssi=${device.rssi}'),
                   ]),
             ),
@@ -275,8 +277,12 @@ class DeviceDetailPage extends StatelessWidget {
               padding: const EdgeInsets.only(top: 8),
               child: ElevatedButton.icon(
                 icon: const Icon(Icons.monitor_heart),
-                label: const Text('进入诊断仪表盘'),
-                onPressed: () => Navigator.push(
+                label: Text(device.adapterHint == 'mqtt'
+                    ? '进入诊断仪表盘 (mqtt 接入 M2.3+ 敬请期待)'
+                    : '进入诊断仪表盘'),
+                onPressed: device.adapterHint == 'mqtt'
+                    ? null
+                    : () => Navigator.push(
                     context,
                     MaterialPageRoute(
                         builder: (_) => TelemetryDashboardPage(
@@ -365,6 +371,18 @@ class _TelemetryDashboardPageState extends State<TelemetryDashboardPage> {
   Color _ageColor(num ms) =>
       ms < 1000 ? Colors.green : (ms < 5000 ? Colors.orange : Colors.red);
 
+  String get _cmdHint {
+    if (widget.adapterHint == 'udpjson') {
+      return 'python -u agent/diagnosis_engine.py --adapter udpjson --ws 5678\n'
+          'python agent/mock_mqtt_device.py --schedule '
+          '"normal:10,brownout:10,normal:5,motion_stop:8,comm_loss:8,normal:10"';
+    }
+    if (widget.adapterHint == 'mqtt') {
+      return '(M2.3+) ESPHome 设备经 MQTT 接入, 敬请期待';
+    }
+    return '(该设备暂无直接接入方案)';
+  }
+
   Widget _led(String label, num? ageMs) {
     final c = ageMs == null ? Colors.grey : _ageColor(ageMs);
     return Column(children: [
@@ -402,7 +420,9 @@ class _TelemetryDashboardPageState extends State<TelemetryDashboardPage> {
     }
     final mv = _num(s?['voltage_mv']) ?? 0;
     final frac = ((mv - 8500) / 4100).clamp(0.0, 1.0);
-    final vColor = (mv > 0 && mv < 10500) ? Colors.red : Colors.green;
+    final vColor = mv == 0
+        ? Colors.grey
+        : (mv < 10500 ? Colors.red : Colors.green);
     final hb = _num(s?['hb_age_ms']);
     final gps = _num(s?['gps_age_ms']);
     final t = _num(s?['t']) ?? 0;
@@ -416,7 +436,9 @@ class _TelemetryDashboardPageState extends State<TelemetryDashboardPage> {
 
     final banner = Container(
       width: double.infinity,
-      color: faults ? Colors.red.shade700 : Colors.green.shade600,
+      color: _snap == null
+          ? Colors.grey.shade600
+          : (faults ? Colors.red.shade700 : Colors.green.shade600),
       padding: const EdgeInsets.symmetric(vertical: 10),
       child: Text(_bannerText(),
           textAlign: TextAlign.center,
@@ -495,6 +517,23 @@ class _TelemetryDashboardPageState extends State<TelemetryDashboardPage> {
                 style: const TextStyle(fontSize: 12, color: Colors.grey)),
           ]),
         ),
+        if (_wsState != 'open' || _snap == null)
+          Card(
+            color: Colors.amber.shade50,
+            child: Padding(
+              padding: const EdgeInsets.all(10),
+              child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text('引擎未连接 (${widget.adapterHint})',
+                        style: const TextStyle(fontWeight: FontWeight.bold)),
+                    const SizedBox(height: 4),
+                    SelectableText(_cmdHint,
+                        style: const TextStyle(
+                            fontFamily: 'monospace', fontSize: 12)),
+                  ]),
+            ),
+          ),
         Expanded(
           child: LayoutBuilder(builder: (c, box) {
             final wide = box.maxWidth > 700;
