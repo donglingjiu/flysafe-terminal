@@ -1,0 +1,298 @@
+[   0.0s][BRIDGE] telemetry bridge on ws://127.0.0.1:5678
+[   0.0s][DIAG] listening on udpin:127.0.0.1:14540 ...
+[   0.0s][DIAG] monitoring... (Ctrl+C stop)
+[   0.0s][DIAG] == STATUS: normal ==
+[   2.0s][DIAG] == STATUS: normal ==
+[   4.1s][DIAG] == STATUS: normal ==
+[   6.1s][DIAG] == STATUS: normal ==
+[   8.1s][DIAG] == STATUS: normal ==
+[  10.1s][DIAG] == STATUS: normal ==
+[  12.2s][DIAG] == STATUS: normal ==
+[  14.2s][DIAG] == STATUS: normal ==
+[  16.2s][DIAG] == STATUS: normal ==
+[  18.3s][DIAG] == STATUS: normal ==
+[  20.3s][DIAG] == STATUS: normal ==
+[  22.3s][DIAG] == STATUS: normal ==
+[  24.4s][DIAG] == STATUS: normal ==
+[  26.4s][DIAG] == STATUS: normal ==
+[  28.4s][DIAG] == STATUS: normal ==
+[  28.9s][DIAG] GPS stream lost >3s -> sensor +1
+[  30.4s][DIAG] == FAULT: sensor         confidence 100.0% ==
+[  32.5s][DIAG] == FAULT: sensor         confidence 100.0% ==
+[  34.5s][DIAG] == FAULT: sensor         confidence 100.0% ==
+[  34.9s][DIAG] GPS stream RECOVERED -> sensor cleared
+[  36.5s][DIAG] == STATUS: normal ==
+[  38.5s][DIAG] == STATUS: normal ==
+[  40.6s][DIAG] == STATUS: normal ==
+[  42.6s][DIAG] == STATUS: normal ==
+[  43.9s][DIAG] GPS stream lost >3s -> sensor +1
+[  44.6s][DIAG] == FAULT: sensor         confidence 100.0% ==
+[  45.9s][DIAG] heartbeat TIMEOUT >5s -> communication +1
+[  46.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  48.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  50.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  52.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  52.9s][DIAG] heartbeat RECOVERED -> attribution reset
+[  54.7s][DIAG] == STATUS: normal ==
+[  56.7s][DIAG] == STATUS: normal ==
+[  58.8s][DIAG] == STATUS: normal ==
+[  59.0s][DIAG] voltage drop 9120mV -> power +1
+[  59.0s][DIAG] voltage drop 9135mV -> power +1
+[  59.1s][DIAG] voltage drop 9150mV -> power +1
+[  59.1s][DIAG] voltage drop 9165mV -> power +1
+[  59.2s][DIAG] voltage drop 9180mV -> power +1
+[  59.2s][DIAG] voltage drop 9195mV -> power +1
+[  59.3s][DIAG] voltage drop 9211mV -> power +1
+[  59.3s][DIAG] voltage drop 9226mV -> power +1
+[  59.4s][DIAG] voltage drop 9241mV -> power +1
+[  59.4s][DIAG] voltage drop 9256mV -> power +1
+[  59.5s][DIAG] voltage drop 9271mV -> power +1
+[  59.5s][DIAG] voltage drop 9286mV -> power +1
+[  59.6s][DIAG] voltage drop 9300mV -> power +1
+[  59.6s][DIAG] voltage drop 9314mV -> power +1
+[  59.7s][DIAG] voltage drop 9328mV -> power +1
+[  59.7s][DIAG] voltage drop 9342mV -> power +1
+[  59.8s][DIAG] voltage drop 9355mV -> power +1
+[  59.8s][DIAG] voltage drop 9368mV -> power +1
+[  59.9s][DIAG] voltage drop 9380mV -> power +1
+[  59.9s][DIAG] voltage drop 9392mV -> power +1
+[  60.0s][DIAG] voltage drop 9403mV -> power +1
+[  60.0s][DIAG] voltage drop 9414mV -> power +1
+[  60.1s][DIAG] voltage drop 9425mV -> power +1
+[  60.1s][DIAG] voltage drop 9434mV -> power +1
+[  60.2s][DIAG] voltage drop 9444mV -> power +1
+[  60.2s][DIAG] voltage drop 9452mV -> power +1
+[  60.3s][DIAG] voltage drop 9460mV -> power +1
+[  60.3s][DIAG] voltage drop 9467mV -> power +1
+[  60.4s][DIAG] voltage drop 9474mV -> power +1
+[  60.4s][DIAG] voltage drop 9479mV -> power +1
+[  60.5s][DIAG] voltage drop 9485mV -> power +1
+[  60.5s][DIAG] voltage drop 9489mV -> power +1
+[  60.6s][DIAG] voltage drop 9493mV -> power +1
+[  60.6s][DIAG] voltage drop 9495mV -> power +1
+[  60.7s][DIAG] voltage drop 9498mV -> power +1
+[  60.7s][DIAG] voltage drop 9499mV -> power +1
+[  60.8s][DIAG] voltage drop 9499mV -> power +1
+[  60.8s][DIAG] voltage drop 9499mV -> power +1
+[  60.8s][DIAG] == FAULT: power          confidence 100.0% ==
+[  60.9s][DIAG] voltage drop 9498mV -> power +1
+[  60.9s][DIAG] voltage drop 9497mV -> power +1
+[  61.0s][DIAG] voltage drop 9494mV -> power +1
+[  61.0s][DIAG] voltage drop 9491mV -> power +1
+[  61.1s][DIAG] voltage drop 9487mV -> power +1
+[  61.1s][DIAG] voltage drop 9482mV -> power +1
+[  61.2s][DIAG] voltage drop 9477mV -> power +1
+[  61.2s][DIAG] voltage drop 9471mV -> power +1
+[  61.3s][DIAG] voltage drop 9464mV -> power +1
+[  61.3s][DIAG] voltage drop 9457mV -> power +1
+[  61.4s][DIAG] voltage drop 9448mV -> power +1
+[  61.4s][DIAG] voltage drop 9440mV -> power +1
+[  61.5s][DIAG] voltage drop 9430mV -> power +1
+[  61.5s][DIAG] voltage drop 9420mV -> power +1
+[  61.6s][DIAG] voltage drop 9410mV -> power +1
+[  61.6s][DIAG] voltage drop 9398mV -> power +1
+[  61.7s][DIAG] voltage drop 9387mV -> power +1
+[  61.7s][DIAG] voltage drop 9375mV -> power +1
+[  61.8s][DIAG] voltage drop 9362mV -> power +1
+[  61.8s][DIAG] voltage drop 9349mV -> power +1
+[  61.9s][DIAG] voltage drop 9336mV -> power +1
+[  61.9s][DIAG] voltage drop 9322mV -> power +1
+[  62.0s][DIAG] voltage drop 9308mV -> power +1
+[  62.0s][DIAG] voltage drop 9294mV -> power +1
+[  62.1s][DIAG] voltage drop 9279mV -> power +1
+[  62.1s][DIAG] voltage drop 9264mV -> power +1
+[  62.2s][DIAG] voltage drop 9249mV -> power +1
+[  62.2s][DIAG] voltage drop 9234mV -> power +1
+[  62.3s][DIAG] voltage drop 9219mV -> power +1
+[  62.3s][DIAG] voltage drop 9204mV -> power +1
+[  62.4s][DIAG] voltage drop 9189mV -> power +1
+[  62.4s][DIAG] voltage drop 9174mV -> power +1
+[  62.5s][DIAG] voltage drop 9159mV -> power +1
+[  62.5s][DIAG] voltage drop 9144mV -> power +1
+[  62.6s][DIAG] voltage drop 9129mV -> power +1
+[  62.6s][DIAG] voltage drop 9114mV -> power +1
+[  62.7s][DIAG] voltage drop 9100mV -> power +1
+[  62.7s][DIAG] voltage drop 9086mV -> power +1
+[  62.8s][DIAG] voltage drop 9072mV -> power +1
+[  62.8s][DIAG] voltage drop 9058mV -> power +1
+[  62.8s][DIAG] == FAULT: power          confidence 100.0% ==
+[  62.9s][DIAG] voltage drop 9045mV -> power +1
+[  62.9s][DIAG] voltage drop 9032mV -> power +1
+[  63.0s][DIAG] voltage drop 9020mV -> power +1
+[  63.0s][DIAG] voltage drop 9008mV -> power +1
+[  63.1s][DIAG] voltage drop 8997mV -> power +1
+[  63.1s][DIAG] voltage drop 8986mV -> power +1
+[  63.2s][DIAG] voltage drop 8975mV -> power +1
+[  63.2s][DIAG] voltage drop 8966mV -> power +1
+[  63.3s][DIAG] voltage drop 8956mV -> power +1
+[  63.3s][DIAG] voltage drop 8948mV -> power +1
+[  63.4s][DIAG] voltage drop 8940mV -> power +1
+[  63.4s][DIAG] voltage drop 8933mV -> power +1
+[  63.5s][DIAG] voltage drop 8926mV -> power +1
+[  63.5s][DIAG] voltage drop 8920mV -> power +1
+[  63.6s][DIAG] voltage drop 8915mV -> power +1
+[  63.6s][DIAG] voltage drop 8911mV -> power +1
+[  63.7s][DIAG] voltage drop 8907mV -> power +1
+[  63.8s][DIAG] voltage drop 8904mV -> power +1
+[  63.8s][DIAG] voltage drop 8902mV -> power +1
+[  63.9s][DIAG] voltage drop 8900mV -> power +1
+[  63.9s][DIAG] voltage drop 8900mV -> power +1
+[  64.0s][DIAG] voltage drop 8900mV -> power +1
+[  64.0s][DIAG] voltage drop 8901mV -> power +1
+[  64.1s][DIAG] voltage drop 8902mV -> power +1
+[  64.1s][DIAG] voltage drop 8905mV -> power +1
+[  64.2s][DIAG] voltage drop 8908mV -> power +1
+[  64.2s][DIAG] voltage drop 8912mV -> power +1
+[  64.3s][DIAG] voltage drop 8916mV -> power +1
+[  64.3s][DIAG] voltage drop 8922mV -> power +1
+[  64.4s][DIAG] voltage drop 8928mV -> power +1
+[  64.4s][DIAG] voltage drop 8934mV -> power +1
+[  64.5s][DIAG] voltage drop 8942mV -> power +1
+[  64.5s][DIAG] voltage drop 8950mV -> power +1
+[  64.6s][DIAG] voltage drop 8959mV -> power +1
+[  64.6s][DIAG] voltage drop 8968mV -> power +1
+[  64.7s][DIAG] voltage drop 8978mV -> power +1
+[  64.7s][DIAG] voltage drop 8988mV -> power +1
+[  64.8s][DIAG] voltage drop 8999mV -> power +1
+[  64.8s][DIAG] voltage drop 9011mV -> power +1
+[  64.9s][DIAG] voltage drop 9023mV -> power +1
+[  64.9s][DIAG] == FAULT: power          confidence 100.0% ==
+[  64.9s][DIAG] voltage drop 9036mV -> power +1
+[  65.0s][DIAG] voltage drop 9048mV -> power +1
+[  65.0s][DIAG] voltage drop 9062mV -> power +1
+[  65.1s][DIAG] voltage drop 9075mV -> power +1
+[  65.1s][DIAG] voltage drop 9089mV -> power +1
+[  65.2s][DIAG] voltage drop 9104mV -> power +1
+[  65.2s][DIAG] voltage drop 9118mV -> power +1
+[  65.3s][DIAG] voltage drop 9133mV -> power +1
+[  65.3s][DIAG] voltage drop 9147mV -> power +1
+[  65.4s][DIAG] voltage drop 9163mV -> power +1
+[  65.4s][DIAG] voltage drop 9178mV -> power +1
+[  65.5s][DIAG] voltage drop 9193mV -> power +1
+[  65.5s][DIAG] voltage drop 9208mV -> power +1
+[  65.6s][DIAG] voltage drop 9223mV -> power +1
+[  65.6s][DIAG] voltage drop 9238mV -> power +1
+[  65.7s][DIAG] voltage drop 9253mV -> power +1
+[  65.7s][DIAG] voltage drop 9268mV -> power +1
+[  65.8s][DIAG] voltage drop 9283mV -> power +1
+[  65.8s][DIAG] voltage drop 9297mV -> power +1
+[  65.9s][DIAG] voltage drop 9311mV -> power +1
+[  65.9s][DIAG] voltage drop 9325mV -> power +1
+[  66.0s][DIAG] voltage drop 9339mV -> power +1
+[  66.0s][DIAG] voltage drop 9352mV -> power +1
+[  66.1s][DIAG] voltage drop 9365mV -> power +1
+[  66.1s][DIAG] voltage drop 9378mV -> power +1
+[  66.2s][DIAG] voltage drop 9390mV -> power +1
+[  66.2s][DIAG] voltage drop 9401mV -> power +1
+[  66.3s][DIAG] voltage drop 9412mV -> power +1
+[  66.3s][DIAG] voltage drop 9422mV -> power +1
+[  66.4s][DIAG] voltage drop 9432mV -> power +1
+[  66.4s][DIAG] voltage drop 9442mV -> power +1
+[  66.5s][DIAG] voltage drop 9450mV -> power +1
+[  66.5s][DIAG] voltage drop 9458mV -> power +1
+[  66.6s][DIAG] voltage drop 9466mV -> power +1
+[  66.6s][DIAG] voltage drop 9472mV -> power +1
+[  66.7s][DIAG] voltage drop 9478mV -> power +1
+[  66.8s][DIAG] voltage drop 9483mV -> power +1
+[  66.8s][DIAG] voltage drop 9488mV -> power +1
+[  66.9s][DIAG] voltage drop 9492mV -> power +1
+[  66.9s][DIAG] voltage drop 9495mV -> power +1
+[  66.9s][DIAG] == FAULT: power          confidence 100.0% ==
+[  67.0s][DIAG] voltage drop 9497mV -> power +1
+[  67.0s][DIAG] voltage drop 9499mV -> power +1
+[  67.1s][DIAG] voltage drop 9499mV -> power +1
+[  67.1s][DIAG] voltage drop 9499mV -> power +1
+[  67.2s][DIAG] voltage drop 9499mV -> power +1
+[  67.2s][DIAG] voltage drop 9497mV -> power +1
+[  67.3s][DIAG] voltage drop 9495mV -> power +1
+[  67.3s][DIAG] voltage drop 9492mV -> power +1
+[  67.4s][DIAG] voltage drop 9488mV -> power +1
+[  67.4s][DIAG] voltage drop 9484mV -> power +1
+[  67.5s][DIAG] voltage drop 9478mV -> power +1
+[  67.5s][DIAG] voltage drop 9472mV -> power +1
+[  67.6s][DIAG] voltage drop 9466mV -> power +1
+[  67.6s][DIAG] voltage drop 9458mV -> power +1
+[  67.7s][DIAG] voltage drop 9450mV -> power +1
+[  67.7s][DIAG] voltage drop 9442mV -> power +1
+[  67.8s][DIAG] voltage drop 9432mV -> power +1
+[  67.8s][DIAG] voltage drop 9422mV -> power +1
+[  67.9s][DIAG] voltage drop 9412mV -> power +1
+[  67.9s][DIAG] voltage drop 9401mV -> power +1
+[  68.0s][DIAG] voltage RECOVERED -> power cleared
+[  68.9s][DIAG] == STATUS: normal ==
+[  71.0s][DIAG] == STATUS: normal ==
+[  73.0s][DIAG] == STATUS: normal ==
+[  75.0s][DIAG] == STATUS: normal ==
+[  77.0s][DIAG] == STATUS: normal ==
+[  79.1s][DIAG] == STATUS: normal ==
+[  81.1s][DIAG] == STATUS: normal ==
+[  83.0s][DIAG] GPS stream lost >3s -> sensor +1
+[  83.1s][DIAG] == FAULT: sensor         confidence 100.0% ==
+[  85.0s][DIAG] heartbeat TIMEOUT >5s -> communication +1
+[  85.1s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  87.1s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  89.2s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  91.2s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  93.2s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  95.2s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  97.2s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  99.3s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 101.3s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 103.3s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 105.3s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 107.3s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 109.4s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 111.4s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 113.4s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 115.4s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 117.4s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 119.4s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 121.5s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 123.5s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 125.5s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 127.5s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 129.5s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 131.5s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 133.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 135.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 137.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 139.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 141.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 143.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 145.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 147.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 149.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 151.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 153.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 155.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 157.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 159.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 161.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 163.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 165.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 167.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 169.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 171.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 173.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 175.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 177.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 180.0s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 182.0s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 184.0s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 186.0s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 188.0s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 190.1s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 192.1s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 194.1s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 196.1s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 198.1s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 200.1s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 202.2s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 204.2s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 206.2s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 208.2s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 210.2s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 212.3s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 214.3s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 216.3s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 218.3s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
