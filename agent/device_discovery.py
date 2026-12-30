@@ -1,24 +1,23 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-device_discovery.py v1 - 设备发现层 (M2.2)
-  mDNS/DNS-SD: zeroconf 浏览常见服务类型 + FLYSAFE 自定义 _flysafe._udp
-  BLE:         bleak 被动扫描(可选, 失败/为空不阻塞)
-  输出: 终端清单 + JSON 设备档案落盘(名称/地址/端口/固件/TXT=软硬件信息)
-用法:
-  python agent/device_discovery.py --mdns 8 --ble 6 --log docs\validation\inventory.txt
+device_discovery.py v1 - 璁惧鍙戠幇灞?(M2.2)
+  mDNS/DNS-SD: zeroconf 娴忚甯歌鏈嶅姟绫诲瀷 + FLYSAFE 鑷畾涔?_flysafe._udp
+  BLE:         bleak 琚姩鎵弿(鍙€? 澶辫触/涓虹┖涓嶉樆濉?
+  杈撳嚭: 缁堢娓呭崟 + JSON 璁惧妗ｆ钀界洏(鍚嶇О/鍦板潃/绔彛/鍥轰欢/TXT=杞‖浠朵俊鎭?
+鐢ㄦ硶:
+  python agent/device_discovery.py --mdns 8 --ble 6 --log docs/validation/inventory.txt
 """
 import json, socket, time, argparse, asyncio, datetime, sys
 
 MDNS_TYPES = [
-    "_flysafe._udp.local.",          # FLYSAFE 遥测契约(udpjson)
-    "_esphomelib._tcp.local.",       # ESPHome 固件设备
+    "_flysafe._udp.local.",          # FLYSAFE 閬ユ祴濂戠害(udpjson)
+    "_esphomelib._tcp.local.",       # ESPHome 鍥轰欢璁惧
     "_home-assistant._tcp.local.",
-    "_http._tcp.local.",             # 路由器/打印机/NAS web
-    "_googlecast._tcp.local.",       # 电视/投屏
+    "_http._tcp.local.",             # 璺敱鍣?鎵撳嵃鏈?NAS web
+    "_googlecast._tcp.local.",       # 鐢佃/鎶曞睆
     "_airplay._tcp.local.",
-    "_ipp._tcp.local.",              # 打印机
-    "_workstation._tcp.local.",      # Windows/Samba 主机
+    "_ipp._tcp.local.",              # 鎵撳嵃鏈?    "_workstation._tcp.local.",      # Windows/Samba 涓绘満
     "_androidtvremote2._tcp.local.",
     "_spotify-connect._tcp.local.",
 ]
@@ -99,18 +98,18 @@ def discover_ble(seconds):
     try:
         from bleak import BleakScanner
     except ImportError:
-        print("[BLE] bleak 未安装, 跳过 (pip install bleak)")
+        print("[BLE] bleak 鏈畨瑁? 璺宠繃 (pip install bleak)")
         return []
     async def _scan():
         try:
             return await BleakScanner.discover(timeout=seconds)
         except Exception as e:
-            print("[BLE] 扫描失败({}), 跳过".format(e))
+            print("[BLE] 鎵弿澶辫触({}), 璺宠繃".format(e))
             return []
     try:
         devs = asyncio.run(_scan())
     except Exception as e:
-        print("[BLE] 运行异常({}), 跳过".format(e))
+        print("[BLE] 杩愯寮傚父({}), 璺宠繃".format(e))
         return []
     out = []
     for d in devs:
@@ -125,34 +124,34 @@ def discover_ble(seconds):
 
 
 def print_inventory(inv):
-    print("== FLYSAFE 设备发现 (M2.2)  {} ==".format(inv["scanned_at"]))
+    print("== FLYSAFE 璁惧鍙戠幇 (M2.2)  {} ==".format(inv["scanned_at"]))
     md = [d for d in inv["devices"] if d["source"] == "mdns"]
     bl = [d for d in inv["devices"] if d["source"] == "ble"]
-    print("[mDNS] 浏览 {} 类服务 {}s, 发现 {} 台:".format(len(MDNS_TYPES), inv["mdns_seconds"], len(md)))
+    print("[mDNS] 娴忚 {} 绫绘湇鍔?{}s, 鍙戠幇 {} 鍙?".format(len(MDNS_TYPES), inv["mdns_seconds"], len(md)))
     for d in md:
         txt = " ".join("{}={}".format(k, v) for k, v in list(d["txt"].items())[:4])
-        tag = "★可诊断({}|{})".format(d["adapter_hint"], d["hint_note"]) if d["diagnosable"] == "probable" else "档案"
+        tag = "鈽呭彲璇婃柇({}|{})".format(d["adapter_hint"], d["hint_note"]) if d["diagnosable"] == "probable" else "妗ｆ"
         print("  + {:<26} {:<28} {:>15}:{:<5} {} [{}]".format(
             d["name"][:26], d["type"], d["addr"], d["port"], txt[:60], tag))
-    print("[BLE] 扫描 {}s, 发现 {} 台:".format(inv["ble_seconds"], len(bl)))
+    print("[BLE] 鎵弿 {}s, 鍙戠幇 {} 鍙?".format(inv["ble_seconds"], len(bl)))
     for d in bl:
         print("  + {:<22} {} rssi={} svc={}".format(d["name"][:22], d["addr"], d.get("rssi"), len(d.get("uuids") or [])))
     n = sum(1 for d in md if d["diagnosable"] == "probable")
-    print("== 汇总: mDNS {} 台 / BLE {} 台, 可诊断 probable {} 台 ==".format(len(md), len(bl), n))
+    print("== 姹囨€? mDNS {} 鍙?/ BLE {} 鍙? 鍙瘖鏂?probable {} 鍙?==".format(len(md), len(bl), n))
 
 
 def main():
     p = argparse.ArgumentParser(description="FLYSAFE device discovery (M2.2)")
-    p.add_argument("--mdns", type=float, default=8.0, help="mDNS 浏览秒数")
-    p.add_argument("--ble", type=float, default=6.0, help="BLE 扫描秒数")
+    p.add_argument("--mdns", type=float, default=8.0, help="mDNS 娴忚绉掓暟")
+    p.add_argument("--ble", type=float, default=6.0, help="BLE 鎵弿绉掓暟")
     p.add_argument("--no-ble", action="store_true")
-    p.add_argument("--log", default=None, help="人类可读清单落盘(.txt)")
-    p.add_argument("--json", default=None, help="JSON 档案落盘(.json)")
+    p.add_argument("--log", default=None, help="浜虹被鍙娓呭崟钀界洏(.txt)")
+    p.add_argument("--json", default=None, help="JSON 妗ｆ钀界洏(.json)")
     args = p.parse_args()
 
     if args.log:
         sys.stdout = Tee(args.log)
-    print("[DISC] 本机 IP: {}".format(socket.gethostbyname(socket.gethostname()) if socket.gethostname() else "?"))
+    print("[DISC] 鏈満 IP: {}".format(socket.gethostbyname(socket.gethostname()) if socket.gethostname() else "?"))
     md = discover_mdns(args.mdns)
     bl = [] if args.no_ble else discover_ble(args.ble)
 
@@ -174,9 +173,9 @@ def main():
     if args.json:
         with open(args.json, "w", encoding="utf-8") as f:
             json.dump(inv, f, ensure_ascii=False, indent=2)
-        print("[DISC] JSON 档案: {}".format(args.json))
+        print("[DISC] JSON 妗ｆ: {}".format(args.json))
     if args.log:
-        print("[DISC] 清单落盘: {}".format(args.log))
+        print("[DISC] 娓呭崟钀界洏: {}".format(args.log))
 
 
 if __name__ == "__main__":
