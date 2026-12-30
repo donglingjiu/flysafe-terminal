@@ -1,0 +1,1234 @@
+{
+  "scanned_at": "2026-12-30 13:46:27",
+  "mdns_seconds": 8.0,
+  "ble_seconds": 6.0,
+  "devices": [
+    {
+      "source": "mdns",
+      "type": "_http._tcp.local.",
+      "name": "Lynn的MacBook Pro",
+      "fullname": "Lynn的MacBook Pro._http._tcp.local.",
+      "addr": "10.16.51.215",
+      "port": 50001,
+      "txt": {
+        "": "None"
+      },
+      "server": "LynndeMacBook-Pro.local.",
+      "diagnosable": "no",
+      "adapter_hint": null,
+      "hint_note": null
+    },
+    {
+      "source": "mdns",
+      "type": "_esphomelib._tcp.local.",
+      "name": "flysafe-washer-01",
+      "fullname": "flysafe-washer-01._esphomelib._tcp.local.",
+      "addr": "10.16.52.151",
+      "port": 8266,
+      "txt": {
+        "board": "esp32dev",
+        "version": "2026.12.0",
+        "mac": "AA:BB:CC:DD:EE:01",
+        "friendly_name": "washer-01"
+      },
+      "server": "flysafe-washer-01.local.",
+      "diagnosable": "probable",
+      "adapter_hint": "mqtt",
+      "hint_note": "esphome->mqtt/ha"
+    },
+    {
+      "source": "mdns",
+      "type": "_http._tcp.local.",
+      "name": "flysafe-gateway",
+      "fullname": "flysafe-gateway._http._tcp.local.",
+      "addr": "10.16.52.151",
+      "port": 80,
+      "txt": {
+        "version": "0.3.1",
+        "path": "/"
+      },
+      "server": "flysafe-gateway.local.",
+      "diagnosable": "no",
+      "adapter_hint": null,
+      "hint_note": null
+    },
+    {
+      "source": "mdns",
+      "type": "_flysafe._udp.local.",
+      "name": "washer-01-telem",
+      "fullname": "washer-01-telem._flysafe._udp.local.",
+      "addr": "10.16.52.151",
+      "port": 14561,
+      "txt": {
+        "proto": "udpjson",
+        "device": "washer-01",
+        "board": "mock"
+      },
+      "server": "washer-01-telem.local.",
+      "diagnosable": "probable",
+      "adapter_hint": "udpjson",
+      "hint_note": "proto=udpjson"
+    },
+    {
+      "source": "mdns",
+      "type": "_esphomelib._tcp.local.",
+      "name": "flysafe-plug-02",
+      "fullname": "flysafe-plug-02._esphomelib._tcp.local.",
+      "addr": "10.16.52.151",
+      "port": 8266,
+      "txt": {
+        "board": "esp8266",
+        "version": "2026.12.0",
+        "mac": "AA:BB:CC:DD:EE:02"
+      },
+      "server": "flysafe-plug-02.local.",
+      "diagnosable": "probable",
+      "adapter_hint": "mqtt",
+      "hint_note": "esphome->mqtt/ha"
+    },
+    {
+      "source": "mdns",
+      "type": "_http._tcp.local.",
+      "name": "Zsq-MacBook Pro",
+      "fullname": "Zsq-MacBook Pro._http._tcp.local.",
+      "addr": "10.16.52.222",
+      "port": 50001,
+      "txt": {
+        "": "None"
+      },
+      "server": "Zsq-MacBook-Pro.local.",
+      "diagnosable": "no",
+      "adapter_hint": null,
+      "hint_note": null
+    },
+    {
+      "source": "mdns",
+      "type": "_http._tcp.local.",
+      "name": "hf的MacBookPro",
+      "fullname": "hf的MacBookPro._http._tcp.local.",
+      "addr": "10.16.55.40",
+      "port": 50001,
+      "txt": {
+        "": "None"
+      },
+      "server": "hfMacBookPro.local.",
+      "diagnosable": "no",
+      "adapter_hint": null,
+      "hint_note": null
+    },
+    {
+      "source": "mdns",
+      "type": "_http._tcp.local.",
+      "name": "zsq-Mac mini",
+      "fullname": "zsq-Mac mini._http._tcp.local.",
+      "addr": "10.16.52.70",
+      "port": 50001,
+      "txt": {
+        "": "None"
+      },
+      "server": "zsq-Mac-mini.local.",
+      "diagnosable": "no",
+      "adapter_hint": null,
+      "hint_note": null
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "2D:2E:7E:D0:8F:F0",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "CB:3D:87:93:C8:33",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "4B:85:60:FB:0F:42",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "23:6B:F8:6A:0D:A8",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "67:36:3D:3A:A0:FD",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "68:56:C4:9F:4D:98",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "50:96:AC:62:90:73",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "NZXPJ/ZRjx1a1uIgDvV53bZF8",
+      "addr": "5E:E7:08:F5:E6:14",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "5E:7F:08:1A:EC:2A",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "OpenFit by Shokz",
+      "addr": "A8:F5:E1:6B:7D:3D",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "3B:D1:89:CF:4B:92",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "1A:7F:4D:A4:54:35",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "08:1E:9D:6E:2C:91",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "70:C4:43:B2:2C:75",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "5B:8A:BE:45:C7:A0",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "28:3D:C6:7D:E9:0F",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "27:DF:80:35:AA:A4",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "07:FD:71:74:D9:78",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "NZaqfN4R67ATv1usbTE56chfc",
+      "addr": "64:6A:C7:7E:73:35",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "75:7D:4A:C4:D3:DC",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "7F:C9:CC:54:3D:B2",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "6B:56:B7:97:5F:B7",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "6B:B7:26:76:25:76",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "38:51:E5:70:F6:83",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "1D:BC:63:A4:05:16",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "3C:DD:6E:FB:C2:53",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "2E:AE:A8:7E:C3:6E",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "46:30:8E:DE:53:DF",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "67:62:2E:58:8F:AB",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "3B:A5:1A:47:6B:FD",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "0A:6C:25:5F:CF:EC",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "73:39:5D:C1:08:41",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "B0:A3:F2:C4:77:F2",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "1C:90:19:4D:F4:07",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "69:78:44:9A:6E:48",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "35:1E:F3:9B:96:5D",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "44:60:DD:96:DC:67",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "4A:74:88:DF:7F:6C",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "60:17:42:47:5C:96",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "5B:EE:E4:60:86:CA",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "78:CC:00:FF:93:B0",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "3E:93:51:B3:5C:F3",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "DE:C5:B5:77:A2:35",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "CC:81:2A:EF:92:08",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "7B:86:0C:35:22:BC",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "0B:FC:4C:FA:99:D2",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "51:B4:62:B7:63:EF",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "6A:20:56:1B:79:01",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "61:5F:6B:D6:53:6A",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "5A:5B:11:AB:D2:18",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "7C:75:2E:9D:2F:72",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "54:08:EA:4B:49:9C",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "2B:88:71:63:3A:E2",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "47:34:ED:7B:DF:6F",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "BC1 星光版",
+      "addr": "A4:40:5B:D2:51:3C",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "F8:53:84:B5:56:91",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "4E:C4:57:24:0B:CD",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "73:49:F2:A5:B8:76",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "46:D6:3D:8B:19:D8",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "24:6B:FF:12:4A:A3",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "F9:40:7B:05:02:FB",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "2F:D1:B1:CF:0B:F5",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "45:B6:BC:F3:7A:17",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "01:2C:5B:6D:3B:6B",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "37:AA:81:AE:5C:B1",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "3F:CC:14:6F:FA:9D",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "5F:8C:A8:B6:C3:1A",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "30:54:6E:82:5A:BD",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "C5:DB:DB:C9:1B:8B",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "74:3B:8A:52:8E:CD",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "0F:5A:37:C0:79:FE",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "7E:86:54:F0:F7:C9",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "5A:C7:E8:0F:9C:45",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "7D:B7:95:F1:98:65",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "0A:09:BC:39:0E:79",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "51:0D:FB:AB:08:3C",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "3C:85:1D:13:A1:31",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "2E:1B:68:A0:AE:4C",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "47:0C:B1:7F:10:F2",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "C8:27:5F:9E:3C:FE",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "C0:13:D6:C3:D6:BD",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "33:9A:9B:21:CE:B6",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "11:79:AC:CD:53:12",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "41:7B:DF:39:FA:CC",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "42:8E:4D:A2:9D:3B",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "4D:B9:7B:3F:81:0B",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "22:FE:A4:AA:65:E4",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "0F:61:5B:43:24:75",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "40:00:06:50:0C:3D",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "4B:CE:77:81:FD:AB",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "30:A9:98:A4:33:6E",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "6E:A0:3D:DE:AC:BC",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "51:5B:C3:4F:10:90",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "68:07:18:D7:37:D3",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "F0:A2:F2:C4:77:F2",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "52:96:5A:70:0B:A2",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "7D:3A:59:3A:55:02",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "NPIAgRxsBNHSUyy0DOVbkBFUw",
+      "addr": "54:D2:1C:76:08:35",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "6C:F0:ED:79:23:4C",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "48:C5:39:95:20:DE",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "79:07:D9:28:96:86",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "65:6F:93:7E:7D:BE",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "5A:34:11:1F:C6:C8",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "34:BA:40:E2:D5:A4",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "DD:EE:1C:67:32:AB",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "29:76:09:AB:AB:6E",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "E1:02:BE:12:96:DC",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "7D:8C:76:FA:90:07",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "7D:EF:EB:56:E6:CD",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "6D:43:69:A9:FA:BE",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "1B:D5:18:33:6C:E8",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "07:A0:92:14:DA:28",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "28:07:C4:E3:DD:44",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "75:D6:F9:82:93:08",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "79:BC:83:5B:98:DF",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "23:AE:F7:EF:E5:07",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "5E:78:4C:9F:0C:F2",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "54:B3:61:46:46:F0",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "12:5C:B6:52:F6:4B",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "26:52:C0:E7:4E:68",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "16:F2:3C:11:0B:00",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "D0:16:F6:5C:2F:67",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "67:92:84:72:FA:74",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "7F:D8:C8:67:4E:9F",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "53:AB:6F:56:22:B9",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "61:D2:EA:B6:A7:9D",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "17:33:0A:2A:CE:C3",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "30:A9:98:D0:32:8A",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "7C:16:2B:18:7A:D8",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "4A:40:46:96:1C:76",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "23:36:EC:D5:6B:85",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "DB:6E:AC:C9:E3:6C",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "4E:81:91:E9:70:01",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "68:EF:21:EE:7A:7F",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "76:C4:6F:9C:C6:57",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "43:43:B5:D4:C2:8E",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "6D:41:7A:F7:FF:B7",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "4B:D9:86:45:B0:FB",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "32:5E:2B:92:9B:DC",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "40:ED:C6:D3:7F:98",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "03:00:FE:F8:6C:21",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "0D:42:FE:26:6A:9E",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "66:09:0C:D3:EC:45",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "D3:C2:8A:D6:B1:0A",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "64:79:24:75:36:8E",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "41:A6:BA:34:A9:75",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "4D:38:38:D6:D4:3C",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "49:3E:9C:91:6E:7C",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "54:B8:49:D8:0D:2A",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "0D:18:A6:20:82:30",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "51:1D:41:67:D0:4E",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "D0:79:E6:9A:0B:42",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "53:7C:38:0F:B7:D3",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "C8:37:36:E7:97:3C",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "59:D7:D9:EB:C4:0D",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "72:F8:49:56:4E:24",
+      "rssi": null,
+      "uuids": []
+    },
+    {
+      "source": "ble",
+      "name": "(unknown)",
+      "addr": "66:EA:21:0A:70:14",
+      "rssi": null,
+      "uuids": []
+    }
+  ]
+}
