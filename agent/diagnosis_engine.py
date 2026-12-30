@@ -1,12 +1,15 @@
 ﻿#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-diagnosis_engine.py v3.4 = v3.3(相关性+恢复+drain+自退) + 内嵌遥测桥
-  --ws 5678: 后台线程 10Hz 广播 JSON 快照(心跳龄/GPS龄/电压/姿态/诊断结论/日志尾)
-  浏览器看到的 = 引擎看到的; FAULT横幅 = M0验证过的归因结论直通前端
+diagnosis_engine.py v3.5 = v3.4(WS桥+快照) + 通用接入层(Adapter)
+  诊断核心(六类权重/相关性归因/恢复清账/置信度/优雅退出)逐字保留
+  --adapter mavlink  : MAVLink  --connection udpin:127.0.0.1:14540
+  --adapter udpjson  : JSON over UDP  --bind 127.0.0.1:14561
+  --adapter mqtt     : JSON over MQTT  --mqtt-host broker.emqx.io --mqtt-topic 'flysafe/+/telemetry'
+  统一事件: heartbeat / gps(=liveness) / voltage(mv) / attitude(rad)
 """
 import time, sys, json, threading, asyncio, argparse
-from pymavlink import mavutil
+from protocol_adapter import make_adapter
 try:
     import websockets
 except ImportError:
@@ -16,7 +19,7 @@ FAULT_KEYS = ["communication", "sensor", "power", "firmware", "interference", "l
 CORR_WINDOW, LINK_SYMPTOMS = 3.0, ["sensor"]
 T0 = time.time()
 
-SNAPSHOT = {"t": 0.0, "hb_age_ms": None, "gps_age_ms": None,
+SNAPSHOT = {"t": 0.0, "source": None, "hb_age_ms": None, "gps_age_ms": None,
             "voltage_mv": None, "roll_deg": 0.0, "pitch_deg": 0.0,
             "fault": None, "conf": 0.0, "symptoms": [], "log_tail": []}
 WS_CLIENTS = set()
@@ -27,7 +30,6 @@ def ts():
 
 
 def logline(s):
-    """打印 + 落快照日志尾(前端事件流)"""
     print(ts() + s)
     SNAPSHOT["log_tail"] = (SNAPSHOT["log_tail"] + [s])[-12:]
 
@@ -73,8 +75,8 @@ def ws_bridge(port):
 
 
 class FaultDiagnosisEngine:
-    def __init__(self, connection_string="udpin:127.0.0.1:14540", max_runtime=None):
-        self.conn_str = connection_string
+    def __init__(self, adapter, max_runtime=None):
+        self.adapter = adapter
         self.max_runtime = max_runtime
         self.weights = {k: 0.0 for k in FAULT_KEYS}
         self.trigger_times = {k: None for k in FAULT_KEYS}
@@ -90,48 +92,43 @@ class FaultDiagnosisEngine:
         self.gps_lost_fired = False
         self.hb_timeout_fired = False
 
-    def connect(self):
-        try:
-            self.conn = mavutil.mavlink_connection(self.conn_str)
-            print(ts() + "[DIAG] listening on {} ...".format(self.conn_str))
-            return True
-        except Exception as e:
-            print(ts() + "[DIAG] connect failed: {}".format(e))
-            return False
-
-    def feed(self, msg_type, msg, now):
-        if msg_type == "HEARTBEAT":
+    def feed(self, etype, fields, now):
+        if etype == "heartbeat":
             if self.hb_timeout_fired:
                 logline("[DIAG] heartbeat RECOVERED -> attribution reset")
                 self.reset_account()
             self.hb_timeout_fired = False
             self.last_heartbeat = now
 
-        if msg_type == "GLOBAL_POSITION_INT":
+        elif etype == "gps":
             self.gps_ever_seen = True
             if self.gps_lost_fired:
-                logline("[DIAG] GPS stream RECOVERED -> sensor cleared")
+                logline("[DIAG] liveness stream RECOVERED -> sensor cleared")
                 self.gps_lost_fired = False
                 self.weights["sensor"] = 0.0
                 self.trigger_times["sensor"] = None
             self.last_gps = now
 
-        if msg_type == "SYS_STATUS":
-            v = msg.voltage_battery
+        elif etype == "voltage":
+            v = fields.get("mv")
             SNAPSHOT["voltage_mv"] = v
             if 0 < v < 10500:
                 self.weights["power"] += 1.0
                 self.trigger_times["power"] = now
-                logline("[DIAG] voltage drop {}mV -> power +1".format(v))
+                self._vd_n = getattr(self, "_vd_n", 0) + 1
+                if self._vd_n % 10 == 1:
+                    logline("[DIAG] voltage drop {}mV -> power +1".format(v))
             elif v >= 10500 and self.weights["power"] > 0:
                 logline("[DIAG] voltage RECOVERED -> power cleared")
                 self.weights["power"] = 0.0
                 self.trigger_times["power"] = None
 
-        if msg_type == "ATTITUDE":
-            SNAPSHOT["roll_deg"] = round(msg.roll * 57.2958, 1)
-            SNAPSHOT["pitch_deg"] = round(msg.pitch * 57.2958, 1)
-            if abs(msg.roll) > 1.0 or abs(msg.pitch) > 1.0:
+        elif etype == "attitude":
+            roll = fields.get("roll_rad", 0.0)
+            pitch = fields.get("pitch_rad", 0.0)
+            SNAPSHOT["roll_deg"] = round(roll * 57.2958, 1)
+            SNAPSHOT["pitch_deg"] = round(pitch * 57.2958, 1)
+            if abs(roll) > 1.0 or abs(pitch) > 1.0:
                 self.weights["sensor"] += 0.5
                 self.trigger_times["sensor"] = now
 
@@ -158,9 +155,10 @@ class FaultDiagnosisEngine:
         return top[0], top[1], symptoms
 
     def run(self):
-        if not self.connect():
+        if not self.adapter.connect():
             return
-        print(ts() + "[DIAG] monitoring... (Ctrl+C stop)")
+        SNAPSHOT["source"] = self.adapter.name
+        print(ts() + "[DIAG] monitoring via {} adapter... (Ctrl+C stop)".format(self.adapter.name))
         last_report = None
         try:
             while True:
@@ -179,16 +177,12 @@ class FaultDiagnosisEngine:
                         and now - self.last_gps > 3.0):
                     self.weights["sensor"] += 1.0
                     self.trigger_times["sensor"] = now
-                    logline("[DIAG] GPS stream lost >3s -> sensor +1")
+                    logline("[DIAG] liveness stream lost >3s -> sensor +1")
                     self.gps_lost_fired = True
 
-                while True:
-                    msg = self.conn.recv_match(blocking=False)
-                    if msg is None:
-                        break
-                    self.feed(msg.get_type(), msg, now)
+                for etype, fields in self.adapter.poll():
+                    self.feed(etype, fields, now)
 
-                # 快照: 链路龄与诊断结论实时同步给前端
                 SNAPSHOT["t"] = round(now - T0, 1)
                 SNAPSHOT["hb_age_ms"] = int((now - self.last_heartbeat) * 1000) if self.last_heartbeat else None
                 SNAPSHOT["gps_age_ms"] = int((now - self.last_gps) * 1000) if self.last_gps else None
@@ -215,18 +209,20 @@ class FaultDiagnosisEngine:
         except KeyboardInterrupt:
             print("\n[DIAG] stopped cleanly")
         finally:
-            try:
-                self.conn.close()
-            except Exception:
-                pass
+            self.adapter.close()
 
 
 if __name__ == "__main__":
-    p = argparse.ArgumentParser(description="Fault diagnosis engine v3.4 (built-in telemetry bridge)")
+    p = argparse.ArgumentParser(description="Fault diagnosis engine v3.5 (pluggable adapters)")
+    p.add_argument("--adapter", default="mavlink", choices=["mavlink", "udpjson", "mqtt"])
     p.add_argument("--connection", default="udpin:127.0.0.1:14540")
+    p.add_argument("--bind", default="127.0.0.1:14561")
+    p.add_argument("--mqtt-host", default="broker.emqx.io")
+    p.add_argument("--mqtt-port", type=int, default=1883)
+    p.add_argument("--mqtt-topic", default="flysafe/+/telemetry")
     p.add_argument("--log", default=None)
     p.add_argument("--max-runtime", type=float, default=None)
-    p.add_argument("--ws", type=int, default=None, help="WS 广播端口(如 5678), 浏览器仪表盘数据源")
+    p.add_argument("--ws", type=int, default=None)
     args = p.parse_args()
     if args.log:
         sys.stdout = TeeWriter(args.log)
@@ -234,5 +230,5 @@ if __name__ == "__main__":
         threading.Thread(target=ws_bridge, args=(args.ws,), daemon=True).start()
         print(ts() + "[BRIDGE] telemetry bridge on ws://127.0.0.1:{}".format(args.ws))
     elif args.ws:
-        print(ts() + "[BRIDGE] websockets 未安装, 桥未启动 (pip install websockets)")
-    FaultDiagnosisEngine(args.connection, max_runtime=args.max_runtime).run()
+        print(ts() + "[BRIDGE] websockets 未安装, 桥未启动")
+    FaultDiagnosisEngine(make_adapter(args), max_runtime=args.max_runtime).run()
