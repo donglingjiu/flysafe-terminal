@@ -1,0 +1,136 @@
+[   0.0s][BRIDGE] telemetry bridge on ws://127.0.0.1:5678
+[   0.0s][ADP] udpjson listening on 127.0.0.1:14561
+[   0.0s][DIAG] monitoring via udpjson adapter... (Ctrl+C stop)
+[   0.0s][DIAG] == STATUS: normal ==
+[   2.0s][DIAG] == STATUS: normal ==
+[   4.0s][DIAG] == STATUS: normal ==
+[   6.1s][DIAG] == STATUS: normal ==
+[   8.1s][DIAG] == STATUS: normal ==
+[  10.1s][DIAG] == STATUS: normal ==
+[  12.1s][DIAG] == STATUS: normal ==
+[  14.1s][DIAG] == STATUS: normal ==
+[  16.1s][DIAG] == STATUS: normal ==
+[  18.2s][DIAG] == STATUS: normal ==
+[  20.2s][DIAG] == STATUS: normal ==
+[  22.2s][DIAG] == STATUS: normal ==
+[  24.2s][DIAG] == STATUS: normal ==
+[  26.2s][DIAG] == STATUS: normal ==
+[  28.2s][DIAG] == STATUS: normal ==
+[  30.3s][DIAG] == STATUS: normal ==
+[  30.4s][DIAG] voltage drop 9519mV -> power +1
+[  32.3s][DIAG] == FAULT: power          confidence 100.0% ==
+[  32.8s][DIAG] voltage drop 9087mV -> power +1
+[  34.3s][DIAG] == FAULT: power          confidence 100.0% ==
+[  35.4s][DIAG] voltage drop 9290mV -> power +1
+[  36.3s][DIAG] == FAULT: power          confidence 100.0% ==
+[  37.9s][DIAG] voltage drop 9521mV -> power +1
+[  38.3s][DIAG] == FAULT: power          confidence 100.0% ==
+[  40.3s][DIAG] voltage RECOVERED -> power cleared
+[  40.3s][DIAG] == STATUS: normal ==
+[  42.4s][DIAG] == STATUS: normal ==
+[  44.4s][DIAG] == STATUS: normal ==
+[  46.4s][DIAG] == STATUS: normal ==
+[  48.2s][DIAG] liveness stream lost >3s -> sensor +1
+[  48.4s][DIAG] == FAULT: sensor         confidence 100.0% ==
+[  50.4s][DIAG] == FAULT: sensor         confidence 100.0% ==
+[  52.4s][DIAG] == FAULT: sensor         confidence 100.0% ==
+[  54.5s][DIAG] == FAULT: sensor         confidence 100.0% ==
+[  56.5s][DIAG] == FAULT: sensor         confidence 100.0% ==
+[  58.2s][DIAG] heartbeat TIMEOUT >5s -> communication +1
+[  58.5s][DIAG] == FAULT: communication  confidence  50.0% ==
+[  60.5s][DIAG] == FAULT: communication  confidence  50.0% ==
+[  61.4s][DIAG] heartbeat RECOVERED -> attribution reset
+[  62.5s][DIAG] == STATUS: normal ==
+[  64.5s][DIAG] == STATUS: normal ==
+[  66.6s][DIAG] == STATUS: normal ==
+[  68.6s][DIAG] == STATUS: normal ==
+[  70.6s][DIAG] == STATUS: normal ==
+[  72.6s][DIAG] == STATUS: normal ==
+[  74.2s][DIAG] liveness stream lost >3s -> sensor +1
+[  74.6s][DIAG] == FAULT: sensor         confidence 100.0% ==
+[  76.2s][DIAG] heartbeat TIMEOUT >5s -> communication +1
+[  76.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  78.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  80.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  82.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  84.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  86.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  88.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  90.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  92.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  94.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  96.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  98.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 100.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 102.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 104.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 106.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 108.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 111.0s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 113.0s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 115.0s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 117.0s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 119.0s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 121.1s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 123.1s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 125.1s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 126.7s][DIAG] heartbeat RECOVERED -> attribution reset
+[ 127.1s][DIAG] == STATUS: normal ==
+[ 129.1s][DIAG] == STATUS: normal ==
+[ 131.1s][DIAG] == STATUS: normal ==
+[ 133.2s][DIAG] == STATUS: normal ==
+[ 135.2s][DIAG] == STATUS: normal ==
+[ 136.8s][DIAG] voltage drop 9519mV -> power +1
+[ 137.2s][DIAG] == FAULT: power          confidence 100.0% ==
+[ 139.2s][DIAG] == FAULT: power          confidence 100.0% ==
+[ 139.3s][DIAG] voltage drop 9087mV -> power +1
+[ 141.2s][DIAG] == FAULT: power          confidence 100.0% ==
+[ 141.8s][DIAG] voltage drop 9291mV -> power +1
+[ 143.2s][DIAG] == FAULT: power          confidence 100.0% ==
+[ 144.3s][DIAG] voltage drop 9521mV -> power +1
+[ 145.3s][DIAG] == FAULT: power          confidence 100.0% ==
+[ 146.8s][DIAG] voltage RECOVERED -> power cleared
+[ 147.3s][DIAG] == STATUS: normal ==
+[ 149.3s][DIAG] == STATUS: normal ==
+[ 151.3s][DIAG] == STATUS: normal ==
+[ 153.4s][DIAG] == STATUS: normal ==
+[ 154.6s][DIAG] liveness stream lost >3s -> sensor +1
+[ 155.4s][DIAG] == FAULT: sensor         confidence 100.0% ==
+[ 157.4s][DIAG] == FAULT: sensor         confidence 100.0% ==
+[ 159.4s][DIAG] == FAULT: sensor         confidence 100.0% ==
+[ 161.4s][DIAG] == FAULT: sensor         confidence 100.0% ==
+[ 163.4s][DIAG] == FAULT: sensor         confidence 100.0% ==
+[ 164.6s][DIAG] heartbeat TIMEOUT >5s -> communication +1
+[ 165.5s][DIAG] == FAULT: communication  confidence  50.0% ==
+[ 167.5s][DIAG] == FAULT: communication  confidence  50.0% ==
+[ 167.8s][DIAG] heartbeat RECOVERED -> attribution reset
+[ 169.5s][DIAG] == STATUS: normal ==
+[ 171.5s][DIAG] == STATUS: normal ==
+[ 173.5s][DIAG] == STATUS: normal ==
+[ 175.6s][DIAG] == STATUS: normal ==
+[ 177.6s][DIAG] == STATUS: normal ==
+[ 179.6s][DIAG] == STATUS: normal ==
+[ 180.7s][DIAG] liveness stream lost >3s -> sensor +1
+[ 181.6s][DIAG] == FAULT: sensor         confidence 100.0% ==
+[ 182.7s][DIAG] heartbeat TIMEOUT >5s -> communication +1
+[ 183.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 185.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 187.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 189.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 191.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 193.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 195.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 197.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 199.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 201.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 203.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 205.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 207.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 209.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 211.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 213.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 215.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 217.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 219.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+
+[DIAG] stopped cleanly

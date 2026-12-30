@@ -1,0 +1,324 @@
+[   0.0s][BRIDGE] telemetry bridge on ws://127.0.0.1:5678
+[   0.0s][ADP] udpjson listening on 127.0.0.1:14561
+[   0.0s][DIAG] monitoring via udpjson adapter... (Ctrl+C stop)
+[   0.0s][DIAG] == STATUS: normal ==
+[   2.0s][DIAG] == STATUS: normal ==
+[   4.0s][DIAG] == STATUS: normal ==
+[   6.0s][DIAG] == STATUS: normal ==
+[   8.1s][DIAG] == STATUS: normal ==
+[  10.1s][DIAG] == STATUS: normal ==
+[  12.1s][DIAG] == STATUS: normal ==
+[  14.1s][DIAG] == STATUS: normal ==
+[  16.1s][DIAG] == STATUS: normal ==
+[  18.1s][DIAG] == STATUS: normal ==
+[  20.2s][DIAG] == STATUS: normal ==
+[  21.3s][DIAG] voltage drop 9519mV -> power +1
+[  22.2s][DIAG] == FAULT: power          confidence 100.0% ==
+[  23.8s][DIAG] voltage drop 9087mV -> power +1
+[  24.2s][DIAG] == FAULT: power          confidence 100.0% ==
+[  26.2s][DIAG] == FAULT: power          confidence 100.0% ==
+[  26.3s][DIAG] voltage drop 9290mV -> power +1
+[  28.2s][DIAG] == FAULT: power          confidence 100.0% ==
+[  28.8s][DIAG] voltage drop 9521mV -> power +1
+[  30.3s][DIAG] == FAULT: power          confidence 100.0% ==
+[  31.3s][DIAG] voltage RECOVERED -> power cleared
+[  32.3s][DIAG] == STATUS: normal ==
+[  34.3s][DIAG] == STATUS: normal ==
+[  36.3s][DIAG] == STATUS: normal ==
+[  38.3s][DIAG] == STATUS: normal ==
+[  39.0s][DIAG] liveness stream lost >3s -> sensor +1
+[  40.4s][DIAG] == FAULT: sensor         confidence 100.0% ==
+[  42.4s][DIAG] == FAULT: sensor         confidence 100.0% ==
+[  44.4s][DIAG] == FAULT: sensor         confidence 100.0% ==
+[  46.4s][DIAG] == FAULT: sensor         confidence 100.0% ==
+[  48.4s][DIAG] == FAULT: sensor         confidence 100.0% ==
+[  49.1s][DIAG] heartbeat TIMEOUT >5s -> communication +1
+[  50.5s][DIAG] == FAULT: communication  confidence  50.0% ==
+[  52.3s][DIAG] heartbeat RECOVERED -> attribution reset
+[  52.5s][DIAG] == STATUS: normal ==
+[  54.5s][DIAG] == STATUS: normal ==
+[  56.5s][DIAG] == STATUS: normal ==
+[  58.5s][DIAG] == STATUS: normal ==
+[  60.5s][DIAG] == STATUS: normal ==
+[  62.6s][DIAG] == STATUS: normal ==
+[  64.6s][DIAG] == STATUS: normal ==
+[  65.1s][DIAG] liveness stream lost >3s -> sensor +1
+[  66.6s][DIAG] == FAULT: sensor         confidence 100.0% ==
+[  67.2s][DIAG] heartbeat TIMEOUT >5s -> communication +1
+[  68.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  70.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  72.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  74.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  76.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  78.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  80.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  82.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  84.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  86.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  88.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  90.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  92.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  94.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[  95.6s][DIAG] heartbeat RECOVERED -> attribution reset
+[  96.8s][DIAG] == STATUS: normal ==
+[  98.9s][DIAG] == STATUS: normal ==
+[ 100.9s][DIAG] == STATUS: normal ==
+[ 102.9s][DIAG] == STATUS: normal ==
+[ 104.9s][DIAG] == STATUS: normal ==
+[ 105.7s][DIAG] voltage drop 9518mV -> power +1
+[ 106.9s][DIAG] == FAULT: power          confidence 100.0% ==
+[ 108.2s][DIAG] voltage drop 9086mV -> power +1
+[ 109.0s][DIAG] == FAULT: power          confidence 100.0% ==
+[ 110.7s][DIAG] voltage drop 9291mV -> power +1
+[ 111.0s][DIAG] == FAULT: power          confidence 100.0% ==
+[ 113.0s][DIAG] == FAULT: power          confidence 100.0% ==
+[ 113.2s][DIAG] voltage drop 9521mV -> power +1
+[ 115.0s][DIAG] == FAULT: power          confidence 100.0% ==
+[ 115.7s][DIAG] voltage RECOVERED -> power cleared
+[ 117.0s][DIAG] == STATUS: normal ==
+[ 119.0s][DIAG] == STATUS: normal ==
+[ 121.1s][DIAG] == STATUS: normal ==
+[ 123.1s][DIAG] == STATUS: normal ==
+[ 123.5s][DIAG] liveness stream lost >3s -> sensor +1
+[ 125.1s][DIAG] == FAULT: sensor         confidence 100.0% ==
+[ 127.1s][DIAG] == FAULT: sensor         confidence 100.0% ==
+[ 129.1s][DIAG] == FAULT: sensor         confidence 100.0% ==
+[ 131.2s][DIAG] == FAULT: sensor         confidence 100.0% ==
+[ 133.2s][DIAG] == FAULT: sensor         confidence 100.0% ==
+[ 133.5s][DIAG] heartbeat TIMEOUT >5s -> communication +1
+[ 135.2s][DIAG] == FAULT: communication  confidence  50.0% ==
+[ 136.7s][DIAG] heartbeat RECOVERED -> attribution reset
+[ 137.2s][DIAG] == STATUS: normal ==
+[ 139.2s][DIAG] == STATUS: normal ==
+[ 141.2s][DIAG] == STATUS: normal ==
+[ 143.3s][DIAG] == STATUS: normal ==
+[ 145.3s][DIAG] == STATUS: normal ==
+[ 147.3s][DIAG] == STATUS: normal ==
+[ 149.3s][DIAG] == STATUS: normal ==
+[ 149.6s][DIAG] liveness stream lost >3s -> sensor +1
+[ 151.3s][DIAG] == FAULT: sensor         confidence 100.0% ==
+[ 151.6s][DIAG] heartbeat TIMEOUT >5s -> communication +1
+[ 153.3s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 155.4s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 157.4s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 159.4s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 161.4s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 163.4s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 165.5s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 167.5s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 169.5s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 171.5s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 173.5s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 175.5s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 177.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 179.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 181.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 183.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 185.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 187.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 189.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 191.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 193.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 195.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 197.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 199.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 201.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 203.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 205.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 207.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 209.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 211.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 213.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 215.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 217.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 219.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 221.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 223.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 226.0s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 228.0s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 230.0s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 232.0s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 234.0s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 236.1s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 238.1s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 240.1s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 242.1s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 244.1s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 246.1s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 248.2s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 250.2s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 252.2s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 254.2s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 256.2s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 258.2s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 260.3s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 262.3s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 264.3s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 266.3s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 268.3s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 270.4s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 272.4s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 274.4s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 276.4s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 278.4s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 280.4s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 282.5s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 284.5s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 286.5s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 288.5s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 290.5s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 292.5s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 294.5s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 296.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 298.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 300.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 302.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 304.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 306.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 308.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 310.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 312.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 314.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 316.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 318.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 320.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 322.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 324.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 326.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 328.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 330.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 332.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 334.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 336.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 338.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 340.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 342.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 344.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 347.0s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 349.0s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 351.0s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 353.0s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 355.0s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 357.0s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 359.0s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 361.1s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 363.1s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 365.1s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 367.1s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 369.1s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 371.1s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 373.2s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 375.2s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 377.2s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 379.2s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 381.2s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 383.2s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 385.3s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 387.3s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 389.3s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 391.3s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 393.3s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 395.3s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 397.4s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 399.4s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 401.4s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 403.4s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 405.4s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 407.4s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 409.5s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 411.5s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 413.5s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 415.5s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 417.5s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 419.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 421.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 423.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 425.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 427.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 429.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 431.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 433.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 435.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 437.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 439.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 441.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 443.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 445.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 447.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 449.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 451.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 453.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 455.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 457.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 459.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 461.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 463.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 465.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 467.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 470.0s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 472.0s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 474.0s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 476.0s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 478.0s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 480.1s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 482.1s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 484.1s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 486.1s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 488.1s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 490.1s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 492.1s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 494.2s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 496.2s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 498.2s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 500.2s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 502.2s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 504.2s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 506.3s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 508.3s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 510.3s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 512.3s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 514.3s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 516.3s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 518.4s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 520.4s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 522.4s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 524.4s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 526.4s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 528.4s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 530.5s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 532.5s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 534.5s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 536.5s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 538.5s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 540.5s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 542.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 544.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 546.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 548.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 550.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 552.6s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 554.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 556.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 558.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 560.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 562.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 564.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 566.7s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 568.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 570.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 572.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 574.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 576.8s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 578.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 580.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 582.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 584.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 586.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 588.9s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 591.0s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 593.0s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 595.0s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 597.0s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 599.0s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 601.0s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
+[ 603.0s][DIAG] == FAULT: communication  confidence 100.0%  [root-cause cluster, symptoms: sensor] ==
