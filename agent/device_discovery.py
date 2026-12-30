@@ -145,6 +145,7 @@ def main():
     p.add_argument("--mdns", type=float, default=8.0, help="mDNS 娴忚绉掓暟")
     p.add_argument("--ble", type=float, default=6.0, help="BLE 鎵弿绉掓暟")
     p.add_argument("--no-ble", action="store_true")
+    p.add_argument("--ble-named-only", action="store_true", help="BLE 只保留有名设备(降噪)")
     p.add_argument("--log", default=None, help="浜虹被鍙娓呭崟钀界洏(.txt)")
     p.add_argument("--json", default=None, help="JSON 妗ｆ钀界洏(.json)")
     args = p.parse_args()
@@ -154,6 +155,8 @@ def main():
     print("[DISC] 鏈満 IP: {}".format(socket.gethostbyname(socket.gethostname()) if socket.gethostname() else "?"))
     md = discover_mdns(args.mdns)
     bl = [] if args.no_ble else discover_ble(args.ble)
+    if args.ble_named_only:
+        bl = [d for d in bl if d.get('name') not in ('(unknown)', '')]
 
     devices = []
     for d in md:
