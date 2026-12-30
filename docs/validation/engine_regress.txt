@@ -1,0 +1,576 @@
+[   0.0s][BRIDGE] telemetry bridge on ws://127.0.0.1:5678
+[   0.0s][ADP] mavlink listening on udpin:127.0.0.1:14540 ...
+[   0.0s][DIAG] monitoring via mavlink adapter... (Ctrl+C stop)
+[   0.0s][DIAG] == STATUS: normal ==
+[   2.0s][DIAG] == STATUS: normal ==
+[   4.0s][DIAG] == STATUS: normal ==
+[   6.1s][DIAG] == STATUS: normal ==
+[   8.1s][DIAG] == STATUS: normal ==
+[  10.1s][DIAG] == STATUS: normal ==
+[  12.1s][DIAG] == STATUS: normal ==
+[  14.1s][DIAG] == STATUS: normal ==
+[  16.1s][DIAG] == STATUS: normal ==
+[  18.2s][DIAG] == STATUS: normal ==
+[  20.2s][DIAG] == STATUS: normal ==
+[  22.2s][DIAG] == STATUS: normal ==
+[  24.2s][DIAG] == STATUS: normal ==
+[  26.2s][DIAG] == STATUS: normal ==
+[  28.2s][DIAG] == STATUS: normal ==
+[  30.3s][DIAG] == STATUS: normal ==
+[  32.3s][DIAG] == STATUS: normal ==
+[  34.3s][DIAG] == STATUS: normal ==
+[  36.3s][DIAG] == STATUS: normal ==
+[  38.3s][DIAG] == STATUS: normal ==
+[  40.3s][DIAG] == STATUS: normal ==
+[  42.4s][DIAG] == STATUS: normal ==
+[  44.4s][DIAG] == STATUS: normal ==
+[  46.4s][DIAG] == STATUS: normal ==
+[  48.4s][DIAG] == STATUS: normal ==
+[  50.4s][DIAG] == STATUS: normal ==
+[  52.5s][DIAG] == STATUS: normal ==
+[  54.5s][DIAG] == STATUS: normal ==
+[  56.5s][DIAG] == STATUS: normal ==
+[  58.5s][DIAG] == STATUS: normal ==
+[  60.5s][DIAG] == STATUS: normal ==
+[  62.5s][DIAG] == STATUS: normal ==
+[  64.5s][DIAG] == STATUS: normal ==
+[  66.6s][DIAG] == STATUS: normal ==
+[  68.6s][DIAG] == STATUS: normal ==
+[  70.6s][DIAG] == STATUS: normal ==
+[  72.6s][DIAG] == STATUS: normal ==
+[  74.6s][DIAG] == STATUS: normal ==
+[  76.7s][DIAG] == STATUS: normal ==
+[  78.7s][DIAG] == STATUS: normal ==
+[  80.7s][DIAG] == STATUS: normal ==
+[  82.7s][DIAG] == STATUS: normal ==
+[  84.7s][DIAG] == STATUS: normal ==
+[  86.7s][DIAG] == STATUS: normal ==
+[  88.8s][DIAG] == STATUS: normal ==
+[  90.8s][DIAG] == STATUS: normal ==
+[  92.8s][DIAG] == STATUS: normal ==
+[  94.8s][DIAG] == STATUS: normal ==
+[  96.8s][DIAG] == STATUS: normal ==
+[  98.9s][DIAG] == STATUS: normal ==
+[ 100.9s][DIAG] == STATUS: normal ==
+[ 102.9s][DIAG] == STATUS: normal ==
+[ 104.9s][DIAG] == STATUS: normal ==
+[ 106.9s][DIAG] == STATUS: normal ==
+[ 108.9s][DIAG] == STATUS: normal ==
+[ 111.0s][DIAG] == STATUS: normal ==
+[ 113.0s][DIAG] == STATUS: normal ==
+[ 115.0s][DIAG] == STATUS: normal ==
+[ 117.0s][DIAG] == STATUS: normal ==
+[ 119.0s][DIAG] == STATUS: normal ==
+[ 121.0s][DIAG] == STATUS: normal ==
+[ 123.1s][DIAG] == STATUS: normal ==
+[ 125.1s][DIAG] == STATUS: normal ==
+[ 127.1s][DIAG] == STATUS: normal ==
+[ 129.1s][DIAG] == STATUS: normal ==
+[ 131.1s][DIAG] == STATUS: normal ==
+[ 133.1s][DIAG] == STATUS: normal ==
+[ 135.2s][DIAG] == STATUS: normal ==
+[ 137.2s][DIAG] == STATUS: normal ==
+[ 139.2s][DIAG] == STATUS: normal ==
+[ 141.2s][DIAG] == STATUS: normal ==
+[ 143.2s][DIAG] == STATUS: normal ==
+[ 145.2s][DIAG] == STATUS: normal ==
+[ 147.3s][DIAG] == STATUS: normal ==
+[ 149.3s][DIAG] == STATUS: normal ==
+[ 151.3s][DIAG] == STATUS: normal ==
+[ 153.3s][DIAG] == STATUS: normal ==
+[ 155.3s][DIAG] == STATUS: normal ==
+[ 157.4s][DIAG] == STATUS: normal ==
+[ 159.4s][DIAG] == STATUS: normal ==
+[ 161.4s][DIAG] == STATUS: normal ==
+[ 163.4s][DIAG] == STATUS: normal ==
+[ 165.4s][DIAG] == STATUS: normal ==
+[ 167.5s][DIAG] == STATUS: normal ==
+[ 169.5s][DIAG] == STATUS: normal ==
+[ 171.5s][DIAG] == STATUS: normal ==
+[ 173.5s][DIAG] == STATUS: normal ==
+[ 175.5s][DIAG] == STATUS: normal ==
+[ 177.5s][DIAG] == STATUS: normal ==
+[ 179.6s][DIAG] == STATUS: normal ==
+[ 181.6s][DIAG] == STATUS: normal ==
+[ 183.6s][DIAG] == STATUS: normal ==
+[ 185.6s][DIAG] == STATUS: normal ==
+[ 187.6s][DIAG] == STATUS: normal ==
+[ 189.7s][DIAG] == STATUS: normal ==
+[ 191.7s][DIAG] == STATUS: normal ==
+[ 193.7s][DIAG] == STATUS: normal ==
+[ 195.7s][DIAG] == STATUS: normal ==
+[ 197.7s][DIAG] == STATUS: normal ==
+[ 199.7s][DIAG] == STATUS: normal ==
+[ 201.8s][DIAG] == STATUS: normal ==
+[ 203.8s][DIAG] == STATUS: normal ==
+[ 205.8s][DIAG] == STATUS: normal ==
+[ 207.8s][DIAG] == STATUS: normal ==
+[ 209.8s][DIAG] == STATUS: normal ==
+[ 211.9s][DIAG] == STATUS: normal ==
+[ 213.9s][DIAG] == STATUS: normal ==
+[ 215.9s][DIAG] == STATUS: normal ==
+[ 217.9s][DIAG] == STATUS: normal ==
+[ 219.9s][DIAG] == STATUS: normal ==
+[ 222.0s][DIAG] == STATUS: normal ==
+[ 224.0s][DIAG] == STATUS: normal ==
+[ 226.0s][DIAG] == STATUS: normal ==
+[ 228.0s][DIAG] == STATUS: normal ==
+[ 230.0s][DIAG] == STATUS: normal ==
+[ 232.0s][DIAG] == STATUS: normal ==
+[ 234.1s][DIAG] == STATUS: normal ==
+[ 236.1s][DIAG] == STATUS: normal ==
+[ 238.1s][DIAG] == STATUS: normal ==
+[ 240.1s][DIAG] == STATUS: normal ==
+[ 242.1s][DIAG] == STATUS: normal ==
+[ 244.2s][DIAG] == STATUS: normal ==
+[ 246.2s][DIAG] == STATUS: normal ==
+[ 248.2s][DIAG] == STATUS: normal ==
+[ 250.2s][DIAG] == STATUS: normal ==
+[ 252.2s][DIAG] == STATUS: normal ==
+[ 254.2s][DIAG] == STATUS: normal ==
+[ 256.3s][DIAG] == STATUS: normal ==
+[ 258.3s][DIAG] == STATUS: normal ==
+[ 260.3s][DIAG] == STATUS: normal ==
+[ 262.3s][DIAG] == STATUS: normal ==
+[ 264.3s][DIAG] == STATUS: normal ==
+[ 266.4s][DIAG] == STATUS: normal ==
+[ 268.4s][DIAG] == STATUS: normal ==
+[ 270.4s][DIAG] == STATUS: normal ==
+[ 272.4s][DIAG] == STATUS: normal ==
+[ 274.4s][DIAG] == STATUS: normal ==
+[ 276.4s][DIAG] == STATUS: normal ==
+[ 278.5s][DIAG] == STATUS: normal ==
+[ 280.5s][DIAG] == STATUS: normal ==
+[ 282.5s][DIAG] == STATUS: normal ==
+[ 284.5s][DIAG] == STATUS: normal ==
+[ 286.5s][DIAG] == STATUS: normal ==
+[ 288.6s][DIAG] == STATUS: normal ==
+[ 290.6s][DIAG] == STATUS: normal ==
+[ 292.6s][DIAG] == STATUS: normal ==
+[ 294.6s][DIAG] == STATUS: normal ==
+[ 296.6s][DIAG] == STATUS: normal ==
+[ 298.7s][DIAG] == STATUS: normal ==
+[ 300.7s][DIAG] == STATUS: normal ==
+[ 302.7s][DIAG] == STATUS: normal ==
+[ 304.7s][DIAG] == STATUS: normal ==
+[ 306.7s][DIAG] == STATUS: normal ==
+[ 308.8s][DIAG] == STATUS: normal ==
+[ 310.8s][DIAG] == STATUS: normal ==
+[ 312.8s][DIAG] == STATUS: normal ==
+[ 314.8s][DIAG] == STATUS: normal ==
+[ 316.8s][DIAG] == STATUS: normal ==
+[ 318.8s][DIAG] == STATUS: normal ==
+[ 320.9s][DIAG] == STATUS: normal ==
+[ 322.9s][DIAG] == STATUS: normal ==
+[ 324.9s][DIAG] == STATUS: normal ==
+[ 326.9s][DIAG] == STATUS: normal ==
+[ 328.9s][DIAG] == STATUS: normal ==
+[ 331.0s][DIAG] == STATUS: normal ==
+[ 333.0s][DIAG] == STATUS: normal ==
+[ 335.0s][DIAG] == STATUS: normal ==
+[ 337.0s][DIAG] == STATUS: normal ==
+[ 339.0s][DIAG] == STATUS: normal ==
+[ 341.1s][DIAG] == STATUS: normal ==
+[ 343.1s][DIAG] == STATUS: normal ==
+[ 345.1s][DIAG] == STATUS: normal ==
+[ 347.1s][DIAG] == STATUS: normal ==
+[ 349.1s][DIAG] == STATUS: normal ==
+[ 351.1s][DIAG] == STATUS: normal ==
+[ 353.2s][DIAG] == STATUS: normal ==
+[ 355.2s][DIAG] == STATUS: normal ==
+[ 357.2s][DIAG] == STATUS: normal ==
+[ 359.2s][DIAG] == STATUS: normal ==
+[ 361.2s][DIAG] == STATUS: normal ==
+[ 363.2s][DIAG] == STATUS: normal ==
+[ 365.3s][DIAG] == STATUS: normal ==
+[ 367.3s][DIAG] == STATUS: normal ==
+[ 369.3s][DIAG] == STATUS: normal ==
+[ 371.3s][DIAG] == STATUS: normal ==
+[ 373.3s][DIAG] == STATUS: normal ==
+[ 375.3s][DIAG] == STATUS: normal ==
+[ 377.4s][DIAG] == STATUS: normal ==
+[ 379.4s][DIAG] == STATUS: normal ==
+[ 381.4s][DIAG] == STATUS: normal ==
+[ 383.4s][DIAG] == STATUS: normal ==
+[ 385.4s][DIAG] == STATUS: normal ==
+[ 387.4s][DIAG] == STATUS: normal ==
+[ 389.5s][DIAG] == STATUS: normal ==
+[ 391.5s][DIAG] == STATUS: normal ==
+[ 393.5s][DIAG] == STATUS: normal ==
+[ 395.5s][DIAG] == STATUS: normal ==
+[ 397.5s][DIAG] == STATUS: normal ==
+[ 399.5s][DIAG] == STATUS: normal ==
+[ 401.6s][DIAG] == STATUS: normal ==
+[ 403.6s][DIAG] == STATUS: normal ==
+[ 405.6s][DIAG] == STATUS: normal ==
+[ 407.6s][DIAG] == STATUS: normal ==
+[ 409.6s][DIAG] == STATUS: normal ==
+[ 411.7s][DIAG] == STATUS: normal ==
+[ 413.7s][DIAG] == STATUS: normal ==
+[ 415.7s][DIAG] == STATUS: normal ==
+[ 417.7s][DIAG] == STATUS: normal ==
+[ 419.7s][DIAG] == STATUS: normal ==
+[ 421.7s][DIAG] == STATUS: normal ==
+[ 423.8s][DIAG] == STATUS: normal ==
+[ 425.8s][DIAG] == STATUS: normal ==
+[ 427.8s][DIAG] == STATUS: normal ==
+[ 429.8s][DIAG] == STATUS: normal ==
+[ 431.8s][DIAG] == STATUS: normal ==
+[ 433.8s][DIAG] == STATUS: normal ==
+[ 435.9s][DIAG] == STATUS: normal ==
+[ 437.9s][DIAG] == STATUS: normal ==
+[ 439.9s][DIAG] == STATUS: normal ==
+[ 441.9s][DIAG] == STATUS: normal ==
+[ 443.9s][DIAG] == STATUS: normal ==
+[ 445.9s][DIAG] == STATUS: normal ==
+[ 448.0s][DIAG] == STATUS: normal ==
+[ 450.0s][DIAG] == STATUS: normal ==
+[ 452.0s][DIAG] == STATUS: normal ==
+[ 454.0s][DIAG] == STATUS: normal ==
+[ 456.0s][DIAG] == STATUS: normal ==
+[ 458.1s][DIAG] == STATUS: normal ==
+[ 460.1s][DIAG] == STATUS: normal ==
+[ 462.1s][DIAG] == STATUS: normal ==
+[ 464.1s][DIAG] == STATUS: normal ==
+[ 466.1s][DIAG] == STATUS: normal ==
+[ 468.1s][DIAG] == STATUS: normal ==
+[ 470.2s][DIAG] == STATUS: normal ==
+[ 472.2s][DIAG] == STATUS: normal ==
+[ 474.2s][DIAG] == STATUS: normal ==
+[ 476.2s][DIAG] == STATUS: normal ==
+[ 478.2s][DIAG] == STATUS: normal ==
+[ 480.3s][DIAG] == STATUS: normal ==
+[ 482.3s][DIAG] == STATUS: normal ==
+[ 484.3s][DIAG] == STATUS: normal ==
+[ 486.3s][DIAG] == STATUS: normal ==
+[ 488.3s][DIAG] == STATUS: normal ==
+[ 490.3s][DIAG] == STATUS: normal ==
+[ 492.4s][DIAG] == STATUS: normal ==
+[ 494.4s][DIAG] == STATUS: normal ==
+[ 496.4s][DIAG] == STATUS: normal ==
+[ 498.4s][DIAG] == STATUS: normal ==
+[ 500.4s][DIAG] == STATUS: normal ==
+[ 502.5s][DIAG] == STATUS: normal ==
+[ 504.5s][DIAG] == STATUS: normal ==
+[ 506.5s][DIAG] == STATUS: normal ==
+[ 508.5s][DIAG] == STATUS: normal ==
+[ 510.5s][DIAG] == STATUS: normal ==
+[ 512.5s][DIAG] == STATUS: normal ==
+[ 514.6s][DIAG] == STATUS: normal ==
+[ 516.6s][DIAG] == STATUS: normal ==
+[ 518.6s][DIAG] == STATUS: normal ==
+[ 520.6s][DIAG] == STATUS: normal ==
+[ 522.6s][DIAG] == STATUS: normal ==
+[ 524.6s][DIAG] == STATUS: normal ==
+[ 526.7s][DIAG] == STATUS: normal ==
+[ 528.7s][DIAG] == STATUS: normal ==
+[ 530.7s][DIAG] == STATUS: normal ==
+[ 532.7s][DIAG] == STATUS: normal ==
+[ 534.7s][DIAG] == STATUS: normal ==
+[ 536.8s][DIAG] == STATUS: normal ==
+[ 538.8s][DIAG] == STATUS: normal ==
+[ 540.8s][DIAG] == STATUS: normal ==
+[ 542.8s][DIAG] == STATUS: normal ==
+[ 544.8s][DIAG] == STATUS: normal ==
+[ 546.9s][DIAG] == STATUS: normal ==
+[ 548.9s][DIAG] == STATUS: normal ==
+[ 550.9s][DIAG] == STATUS: normal ==
+[ 552.9s][DIAG] == STATUS: normal ==
+[ 554.9s][DIAG] == STATUS: normal ==
+[ 556.9s][DIAG] == STATUS: normal ==
+[ 559.0s][DIAG] == STATUS: normal ==
+[ 561.0s][DIAG] == STATUS: normal ==
+[ 563.0s][DIAG] == STATUS: normal ==
+[ 565.0s][DIAG] == STATUS: normal ==
+[ 567.0s][DIAG] == STATUS: normal ==
+[ 569.1s][DIAG] == STATUS: normal ==
+[ 571.1s][DIAG] == STATUS: normal ==
+[ 573.1s][DIAG] == STATUS: normal ==
+[ 575.1s][DIAG] == STATUS: normal ==
+[ 577.1s][DIAG] == STATUS: normal ==
+[ 579.2s][DIAG] == STATUS: normal ==
+[ 581.2s][DIAG] == STATUS: normal ==
+[ 583.2s][DIAG] == STATUS: normal ==
+[ 585.2s][DIAG] == STATUS: normal ==
+[ 587.2s][DIAG] == STATUS: normal ==
+[ 589.2s][DIAG] == STATUS: normal ==
+[ 591.3s][DIAG] == STATUS: normal ==
+[ 593.3s][DIAG] == STATUS: normal ==
+[ 595.3s][DIAG] == STATUS: normal ==
+[ 597.3s][DIAG] == STATUS: normal ==
+[ 599.3s][DIAG] == STATUS: normal ==
+[ 601.4s][DIAG] == STATUS: normal ==
+[ 603.4s][DIAG] == STATUS: normal ==
+[ 605.4s][DIAG] == STATUS: normal ==
+[ 607.4s][DIAG] == STATUS: normal ==
+[ 609.4s][DIAG] == STATUS: normal ==
+[ 611.4s][DIAG] == STATUS: normal ==
+[ 613.5s][DIAG] == STATUS: normal ==
+[ 615.5s][DIAG] == STATUS: normal ==
+[ 617.5s][DIAG] == STATUS: normal ==
+[ 619.5s][DIAG] == STATUS: normal ==
+[ 621.6s][DIAG] == STATUS: normal ==
+[ 623.6s][DIAG] == STATUS: normal ==
+[ 625.6s][DIAG] == STATUS: normal ==
+[ 627.6s][DIAG] == STATUS: normal ==
+[ 629.6s][DIAG] == STATUS: normal ==
+[ 631.7s][DIAG] == STATUS: normal ==
+[ 633.7s][DIAG] == STATUS: normal ==
+[ 635.7s][DIAG] == STATUS: normal ==
+[ 637.7s][DIAG] == STATUS: normal ==
+[ 639.7s][DIAG] == STATUS: normal ==
+[ 641.7s][DIAG] == STATUS: normal ==
+[ 643.8s][DIAG] == STATUS: normal ==
+[ 645.8s][DIAG] == STATUS: normal ==
+[ 647.8s][DIAG] == STATUS: normal ==
+[ 649.8s][DIAG] == STATUS: normal ==
+[ 651.8s][DIAG] == STATUS: normal ==
+[ 653.9s][DIAG] == STATUS: normal ==
+[ 655.9s][DIAG] == STATUS: normal ==
+[ 657.9s][DIAG] == STATUS: normal ==
+[ 659.9s][DIAG] == STATUS: normal ==
+[ 661.9s][DIAG] == STATUS: normal ==
+[ 664.0s][DIAG] == STATUS: normal ==
+[ 666.0s][DIAG] == STATUS: normal ==
+[ 668.0s][DIAG] == STATUS: normal ==
+[ 670.0s][DIAG] == STATUS: normal ==
+[ 672.0s][DIAG] == STATUS: normal ==
+[ 674.0s][DIAG] == STATUS: normal ==
+[ 676.1s][DIAG] == STATUS: normal ==
+[ 678.1s][DIAG] == STATUS: normal ==
+[ 680.1s][DIAG] == STATUS: normal ==
+[ 682.1s][DIAG] == STATUS: normal ==
+[ 684.1s][DIAG] == STATUS: normal ==
+[ 686.2s][DIAG] == STATUS: normal ==
+[ 688.2s][DIAG] == STATUS: normal ==
+[ 690.2s][DIAG] == STATUS: normal ==
+[ 692.2s][DIAG] == STATUS: normal ==
+[ 694.2s][DIAG] == STATUS: normal ==
+[ 696.3s][DIAG] == STATUS: normal ==
+[ 698.3s][DIAG] == STATUS: normal ==
+[ 700.3s][DIAG] == STATUS: normal ==
+[ 702.3s][DIAG] == STATUS: normal ==
+[ 704.3s][DIAG] == STATUS: normal ==
+[ 706.3s][DIAG] == STATUS: normal ==
+[ 708.4s][DIAG] == STATUS: normal ==
+[ 710.4s][DIAG] == STATUS: normal ==
+[ 712.4s][DIAG] == STATUS: normal ==
+[ 714.4s][DIAG] == STATUS: normal ==
+[ 716.4s][DIAG] == STATUS: normal ==
+[ 718.5s][DIAG] == STATUS: normal ==
+[ 720.5s][DIAG] == STATUS: normal ==
+[ 722.5s][DIAG] == STATUS: normal ==
+[ 724.5s][DIAG] == STATUS: normal ==
+[ 726.5s][DIAG] == STATUS: normal ==
+[ 728.6s][DIAG] == STATUS: normal ==
+[ 730.6s][DIAG] == STATUS: normal ==
+[ 732.6s][DIAG] == STATUS: normal ==
+[ 734.6s][DIAG] == STATUS: normal ==
+[ 736.6s][DIAG] == STATUS: normal ==
+[ 738.6s][DIAG] == STATUS: normal ==
+[ 740.7s][DIAG] == STATUS: normal ==
+[ 742.7s][DIAG] == STATUS: normal ==
+[ 744.7s][DIAG] == STATUS: normal ==
+[ 746.7s][DIAG] == STATUS: normal ==
+[ 748.7s][DIAG] == STATUS: normal ==
+[ 750.7s][DIAG] == STATUS: normal ==
+[ 752.8s][DIAG] == STATUS: normal ==
+[ 754.8s][DIAG] == STATUS: normal ==
+[ 756.8s][DIAG] == STATUS: normal ==
+[ 758.8s][DIAG] == STATUS: normal ==
+[ 760.8s][DIAG] == STATUS: normal ==
+[ 762.8s][DIAG] == STATUS: normal ==
+[ 764.9s][DIAG] == STATUS: normal ==
+[ 766.9s][DIAG] == STATUS: normal ==
+[ 768.9s][DIAG] == STATUS: normal ==
+[ 770.9s][DIAG] == STATUS: normal ==
+[ 772.9s][DIAG] == STATUS: normal ==
+[ 774.9s][DIAG] == STATUS: normal ==
+[ 777.0s][DIAG] == STATUS: normal ==
+[ 779.0s][DIAG] == STATUS: normal ==
+[ 781.0s][DIAG] == STATUS: normal ==
+[ 783.0s][DIAG] == STATUS: normal ==
+[ 785.0s][DIAG] == STATUS: normal ==
+[ 787.0s][DIAG] == STATUS: normal ==
+[ 789.1s][DIAG] == STATUS: normal ==
+[ 791.1s][DIAG] == STATUS: normal ==
+[ 793.1s][DIAG] == STATUS: normal ==
+[ 795.1s][DIAG] == STATUS: normal ==
+[ 797.1s][DIAG] == STATUS: normal ==
+[ 799.1s][DIAG] == STATUS: normal ==
+[ 801.2s][DIAG] == STATUS: normal ==
+[ 803.2s][DIAG] == STATUS: normal ==
+[ 805.2s][DIAG] == STATUS: normal ==
+[ 807.2s][DIAG] == STATUS: normal ==
+[ 809.2s][DIAG] == STATUS: normal ==
+[ 811.2s][DIAG] == STATUS: normal ==
+[ 813.3s][DIAG] == STATUS: normal ==
+[ 815.3s][DIAG] == STATUS: normal ==
+[ 817.3s][DIAG] == STATUS: normal ==
+[ 819.3s][DIAG] == STATUS: normal ==
+[ 821.3s][DIAG] == STATUS: normal ==
+[ 823.3s][DIAG] == STATUS: normal ==
+[ 825.4s][DIAG] == STATUS: normal ==
+[ 827.4s][DIAG] == STATUS: normal ==
+[ 829.4s][DIAG] == STATUS: normal ==
+[ 831.4s][DIAG] == STATUS: normal ==
+[ 833.4s][DIAG] == STATUS: normal ==
+[ 835.4s][DIAG] == STATUS: normal ==
+[ 837.5s][DIAG] == STATUS: normal ==
+[ 839.5s][DIAG] == STATUS: normal ==
+[ 841.5s][DIAG] == STATUS: normal ==
+[ 843.5s][DIAG] == STATUS: normal ==
+[ 845.5s][DIAG] == STATUS: normal ==
+[ 847.5s][DIAG] == STATUS: normal ==
+[ 849.6s][DIAG] == STATUS: normal ==
+[ 851.6s][DIAG] == STATUS: normal ==
+[ 853.6s][DIAG] == STATUS: normal ==
+[ 855.6s][DIAG] == STATUS: normal ==
+[ 857.6s][DIAG] == STATUS: normal ==
+[ 859.7s][DIAG] == STATUS: normal ==
+[ 861.7s][DIAG] == STATUS: normal ==
+[ 863.7s][DIAG] == STATUS: normal ==
+[ 865.7s][DIAG] == STATUS: normal ==
+[ 867.7s][DIAG] == STATUS: normal ==
+[ 869.8s][DIAG] == STATUS: normal ==
+[ 871.8s][DIAG] == STATUS: normal ==
+[ 873.8s][DIAG] == STATUS: normal ==
+[ 875.8s][DIAG] == STATUS: normal ==
+[ 877.8s][DIAG] == STATUS: normal ==
+[ 879.8s][DIAG] == STATUS: normal ==
+[ 881.9s][DIAG] == STATUS: normal ==
+[ 883.9s][DIAG] == STATUS: normal ==
+[ 885.9s][DIAG] == STATUS: normal ==
+[ 887.9s][DIAG] == STATUS: normal ==
+[ 889.9s][DIAG] == STATUS: normal ==
+[ 891.9s][DIAG] == STATUS: normal ==
+[ 894.0s][DIAG] == STATUS: normal ==
+[ 896.0s][DIAG] == STATUS: normal ==
+[ 898.0s][DIAG] == STATUS: normal ==
+[ 900.0s][DIAG] == STATUS: normal ==
+[ 902.0s][DIAG] == STATUS: normal ==
+[ 904.0s][DIAG] == STATUS: normal ==
+[ 906.1s][DIAG] == STATUS: normal ==
+[ 908.1s][DIAG] == STATUS: normal ==
+[ 910.1s][DIAG] == STATUS: normal ==
+[ 912.1s][DIAG] == STATUS: normal ==
+[ 914.1s][DIAG] == STATUS: normal ==
+[ 916.1s][DIAG] == STATUS: normal ==
+[ 918.2s][DIAG] == STATUS: normal ==
+[ 920.2s][DIAG] == STATUS: normal ==
+[ 922.2s][DIAG] == STATUS: normal ==
+[ 924.2s][DIAG] == STATUS: normal ==
+[ 926.2s][DIAG] == STATUS: normal ==
+[ 928.2s][DIAG] == STATUS: normal ==
+[ 930.3s][DIAG] == STATUS: normal ==
+[ 932.3s][DIAG] == STATUS: normal ==
+[ 934.3s][DIAG] == STATUS: normal ==
+[ 936.3s][DIAG] == STATUS: normal ==
+[ 938.3s][DIAG] == STATUS: normal ==
+[ 940.3s][DIAG] == STATUS: normal ==
+[ 942.4s][DIAG] == STATUS: normal ==
+[ 944.4s][DIAG] == STATUS: normal ==
+[ 946.4s][DIAG] == STATUS: normal ==
+[ 948.4s][DIAG] == STATUS: normal ==
+[ 950.4s][DIAG] == STATUS: normal ==
+[ 952.5s][DIAG] == STATUS: normal ==
+[ 954.5s][DIAG] == STATUS: normal ==
+[ 956.5s][DIAG] == STATUS: normal ==
+[ 958.5s][DIAG] == STATUS: normal ==
+[ 960.5s][DIAG] == STATUS: normal ==
+[ 962.6s][DIAG] == STATUS: normal ==
+[ 964.6s][DIAG] == STATUS: normal ==
+[ 966.6s][DIAG] == STATUS: normal ==
+[ 968.6s][DIAG] == STATUS: normal ==
+[ 970.6s][DIAG] == STATUS: normal ==
+[ 972.6s][DIAG] == STATUS: normal ==
+[ 974.7s][DIAG] == STATUS: normal ==
+[ 976.7s][DIAG] == STATUS: normal ==
+[ 978.7s][DIAG] == STATUS: normal ==
+[ 980.7s][DIAG] == STATUS: normal ==
+[ 982.7s][DIAG] == STATUS: normal ==
+[ 984.8s][DIAG] == STATUS: normal ==
+[ 986.8s][DIAG] == STATUS: normal ==
+[ 988.8s][DIAG] == STATUS: normal ==
+[ 990.8s][DIAG] == STATUS: normal ==
+[ 992.8s][DIAG] == STATUS: normal ==
+[ 994.9s][DIAG] == STATUS: normal ==
+[ 996.9s][DIAG] == STATUS: normal ==
+[ 998.9s][DIAG] == STATUS: normal ==
+[1000.9s][DIAG] == STATUS: normal ==
+[1002.9s][DIAG] == STATUS: normal ==
+[1005.0s][DIAG] == STATUS: normal ==
+[1007.0s][DIAG] == STATUS: normal ==
+[1009.0s][DIAG] == STATUS: normal ==
+[1011.0s][DIAG] == STATUS: normal ==
+[1013.0s][DIAG] == STATUS: normal ==
+[1015.0s][DIAG] == STATUS: normal ==
+[1017.1s][DIAG] == STATUS: normal ==
+[1019.1s][DIAG] == STATUS: normal ==
+[1021.1s][DIAG] == STATUS: normal ==
+[1023.1s][DIAG] == STATUS: normal ==
+[1025.1s][DIAG] == STATUS: normal ==
+[1027.2s][DIAG] == STATUS: normal ==
+[1029.2s][DIAG] == STATUS: normal ==
+[1031.2s][DIAG] == STATUS: normal ==
+[1033.2s][DIAG] == STATUS: normal ==
+[1035.2s][DIAG] == STATUS: normal ==
+[1037.3s][DIAG] == STATUS: normal ==
+[1039.3s][DIAG] == STATUS: normal ==
+[1041.3s][DIAG] == STATUS: normal ==
+[1043.3s][DIAG] == STATUS: normal ==
+[1045.3s][DIAG] == STATUS: normal ==
+[1047.3s][DIAG] == STATUS: normal ==
+[1049.4s][DIAG] == STATUS: normal ==
+[1051.4s][DIAG] == STATUS: normal ==
+[1053.4s][DIAG] == STATUS: normal ==
+[1055.4s][DIAG] == STATUS: normal ==
+[1057.4s][DIAG] == STATUS: normal ==
+[1059.4s][DIAG] == STATUS: normal ==
+[1061.5s][DIAG] == STATUS: normal ==
+[1063.5s][DIAG] == STATUS: normal ==
+[1065.5s][DIAG] == STATUS: normal ==
+[1067.5s][DIAG] == STATUS: normal ==
+[1069.5s][DIAG] == STATUS: normal ==
+[1071.5s][DIAG] == STATUS: normal ==
+[1073.6s][DIAG] == STATUS: normal ==
+[1075.6s][DIAG] == STATUS: normal ==
+[1077.6s][DIAG] == STATUS: normal ==
+[1079.6s][DIAG] == STATUS: normal ==
+[1081.6s][DIAG] == STATUS: normal ==
+[1083.7s][DIAG] == STATUS: normal ==
+[1085.7s][DIAG] == STATUS: normal ==
+[1087.7s][DIAG] == STATUS: normal ==
+[1089.7s][DIAG] == STATUS: normal ==
+[1091.7s][DIAG] == STATUS: normal ==
+[1093.7s][DIAG] == STATUS: normal ==
+[1095.8s][DIAG] == STATUS: normal ==
+[1097.8s][DIAG] == STATUS: normal ==
+[1099.8s][DIAG] == STATUS: normal ==
+[1101.8s][DIAG] == STATUS: normal ==
+[1103.8s][DIAG] == STATUS: normal ==
+[1105.8s][DIAG] == STATUS: normal ==
+[1107.9s][DIAG] == STATUS: normal ==
+[1109.9s][DIAG] == STATUS: normal ==
+[1111.9s][DIAG] == STATUS: normal ==
+[1113.9s][DIAG] == STATUS: normal ==
+[1115.9s][DIAG] == STATUS: normal ==
+[1117.9s][DIAG] == STATUS: normal ==
+[1119.9s][DIAG] == STATUS: normal ==
+[1122.0s][DIAG] == STATUS: normal ==
+[1124.0s][DIAG] == STATUS: normal ==
+[1126.0s][DIAG] == STATUS: normal ==
+[1128.0s][DIAG] == STATUS: normal ==
+[1130.0s][DIAG] == STATUS: normal ==
+[1132.0s][DIAG] == STATUS: normal ==
+[1134.1s][DIAG] == STATUS: normal ==
+[1136.1s][DIAG] == STATUS: normal ==
+[1138.1s][DIAG] == STATUS: normal ==
+[1140.1s][DIAG] == STATUS: normal ==
+[1142.1s][DIAG] == STATUS: normal ==
+[1144.2s][DIAG] == STATUS: normal ==
+[1146.2s][DIAG] == STATUS: normal ==
+[1148.2s][DIAG] == STATUS: normal ==
+[1150.2s][DIAG] == STATUS: normal ==
+[1152.2s][DIAG] == STATUS: normal ==
+[1154.2s][DIAG] == STATUS: normal ==
