@@ -8,7 +8,7 @@ diagnosis_engine.py v3.5 = v3.4(WS桥+快照) + 通用接入层(Adapter)
   --adapter mqtt     : JSON over MQTT  --mqtt-host broker.emqx.io --mqtt-topic 'flysafe/+/telemetry'
   统一事件: heartbeat / gps(=liveness) / voltage(mv) / attitude(rad)
 """
-import time, sys, json, threading, asyncio, argparse
+import time, sys, json, threading, asyncio, argparse, re
 from protocol_adapter import make_adapter
 try:
     import websockets
@@ -29,8 +29,16 @@ def ts():
     return "[{:6.1f}s]".format(time.time() - T0)
 
 
+_LAST_SIG = [None]  # 上一条入列行的模板指纹(数字归一)
+
+
 def logline(s):
+    """终端始终打印; 事件流(log_tail)只记模板转折, 复述不占位 (v3.9)"""
     print(ts() + s)
+    sig = re.sub(r"[\d.]+", "#", s)
+    if sig == _LAST_SIG[0]:
+        return
+    _LAST_SIG[0] = sig
     SNAPSHOT["log_tail"] = (SNAPSHOT["log_tail"] + [s])[-12:]
 
 
