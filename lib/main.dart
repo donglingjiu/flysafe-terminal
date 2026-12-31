@@ -4,6 +4,8 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:web_socket_channel/web_socket_channel.dart';
+import 'package:flutter/foundation.dart' show kIsWeb;
+import 'process_launcher.dart';
 
 void main() => runApp(const FlysafeApp());
 
@@ -191,6 +193,20 @@ class _DeviceListPageState extends State<DeviceListPage> {
 
 // ================= 页面二: 设备详情 =================
 
+Future<void> _autoLaunch(Device device) async {
+  final adapter = device.adapterHint ?? 'udpjson';
+  final err = await procStart('engine', [
+    'python', '-u', 'agent/diagnosis_engine.py', '--adapter', adapter, '--ws', '5678',
+  ]);
+  if (err != null) debugPrint('[LAUNCH] engine: ' + err);
+  if ((device.txt['board'] ?? '') == 'mock') {
+    await procStart('mock', [
+      'python', 'agent/mock_mqtt_device.py', '--schedule',
+      'normal:10,brownout:10,normal:5,motion_stop:8,comm_loss:8,normal:10',
+    ]);
+  }
+}
+
 class DeviceDetailPage extends StatelessWidget {
   final Device device;
   const DeviceDetailPage({super.key, required this.device});
@@ -282,7 +298,9 @@ class DeviceDetailPage extends StatelessWidget {
                     : '进入诊断仪表盘'),
                 onPressed: device.adapterHint == 'mqtt'
                     ? null
-                    : () => Navigator.push(
+                    : () async {
+                  if (!kIsWeb) { _autoLaunch(device); }
+                  Navigator.push(
                     context,
                     MaterialPageRoute(
                         builder: (_) => TelemetryDashboardPage(
@@ -308,6 +326,7 @@ class TelemetryDashboardPage extends StatefulWidget {
 
 class _TelemetryDashboardPageState extends State<TelemetryDashboardPage> {
   WebSocketChannel? _ch;
+  Timer? _procTimer;
   Map<String, dynamic>? _snap;
   String _wsState = 'connecting';
 
@@ -315,6 +334,11 @@ class _TelemetryDashboardPageState extends State<TelemetryDashboardPage> {
   void initState() {
     super.initState();
     _connect();
+    if (!kIsWeb) {
+      _procTimer = Timer.periodic(const Duration(milliseconds: 500), (_) {
+        if (mounted) setState(() {});
+      });
+    }
   }
 
   void _connect() {
@@ -322,8 +346,16 @@ class _TelemetryDashboardPageState extends State<TelemetryDashboardPage> {
     setState(() => _wsState = 'connecting');
     try {
       final ch = WebSocketChannel.connect(Uri.parse('ws://127.0.0.1:5678'));
+    ch.ready.catchError((_) {});
+    Future.delayed(const Duration(seconds: 3), () {
+      if (mounted && _wsState != 'open') _connect();
+    });
       ch.stream.listen(
         (msg) {
+        // ignore: avoid_print
+        print('[WS][DBG] ' + (msg is String
+            ? 'S[' + msg.substring(0, msg.length.clamp(0, 120)) + ']'
+            : 'T=' + msg.runtimeType.toString()));
           try {
             final m = jsonDecode(msg as String) as Map<String, dynamic>;
             if (m['type'] == 'SNAPSHOT') {
@@ -534,8 +566,53 @@ class _TelemetryDashboardPageState extends State<TelemetryDashboardPage> {
                   ]),
             ),
           ),
-        Expanded(
-          child: LayoutBuilder(builder: (c, box) {
+                  if (!kIsWeb)
+            ...procSlots().map((s) => Container(
+                  margin: const EdgeInsets.only(top: 8),
+                  padding: const EdgeInsets.all(10),
+                  decoration: BoxDecoration(
+                      color: Colors.black87,
+                      borderRadius: BorderRadius.circular(8)),
+                  child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Row(children: [
+                          Icon(
+                              s.running
+                                  ? Icons.play_circle
+                                  : Icons.stop_circle,
+                              size: 16,
+                              color: s.running
+                                  ? Colors.greenAccent
+                                  : Colors.grey),
+                          const SizedBox(width: 6),
+                          Text(
+                              '${s.label}: '
+                              '${s.running ? "RUNNING" : "STOPPED"}',
+                              style: const TextStyle(
+                                  fontSize: 12,
+                                  fontWeight: FontWeight.bold)),
+                          const Spacer(),
+                          if (s.running)
+                            GestureDetector(
+                                onTap: () => procStop(s.label),
+                                child: const Text('停止',
+                                    style: TextStyle(
+                                        fontSize: 12,
+                                        color: Colors.redAccent))),
+                        ]),
+                        const SizedBox(height: 4),
+                        Text(
+                            s.tail.isEmpty ? '(无输出)' : s.tail.join('
+'),
+                            style: const TextStyle(
+                                fontFamily: 'monospace',
+                                fontSize: 10,
+                                color: Colors.white70)),
+                      ]),
+                )),
+Expanded(
+        child: LayoutBuilder(builder: (c, box) {
             final wide = box.maxWidth > 700;
             return ListView(
               padding: const EdgeInsets.all(8),

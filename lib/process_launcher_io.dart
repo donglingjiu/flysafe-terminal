@@ -26,17 +26,17 @@ Future<String?> procStart(String label, List<String> cmd, {String? cwd}) async {
     s.running = true;
     s.tail.clear();
     p.stdout
-        .transform(systemEncoding) // Windows=GBK, python 中文不乱码
+        .transform(systemEncoding.decoder) // Windows=GBK, python 中文不乱码
         .transform(const LineSplitter())
         .listen((l) {
       s.tail.add(l.trim());
       if (s.tail.length > 12) s.tail.removeAt(0);
     });
     p.stderr
-        .transform(systemEncoding)
+        .transform(systemEncoding.decoder)
         .transform(const LineSplitter())
         .listen((l) {
-      s.tail.add('[ERR] ' + l.trim());
+      s.tail.add('[ERR] ${l.trim()}');
       if (s.tail.length > 12) s.tail.removeAt(0);
     });
     p.exitCode.then((_) => s.running = false);
